@@ -1,0 +1,14 @@
+flowchart TD
+    N0["Evento de transición del ejercicio"]
+    N1["Abrir FileMediaSource en MediaPlayer"]
+    N2["Mostrar video mediante widget"]
+    N3["Reproducir hasta fin del medio"]
+    N4["Evento de finalización"]
+    N5["Retirar widget y restaurar control"]
+    N6["Presentar instrucciones de limpieza"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6

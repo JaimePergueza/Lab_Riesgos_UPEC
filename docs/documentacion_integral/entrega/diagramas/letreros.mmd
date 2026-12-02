@@ -1,0 +1,15 @@
+flowchart TD
+    N0["Abrir estación con E"]
+    N1["Tomar letrero con R"]
+    N2["Transportar y colocar en destino"]
+    N3{"Dos letreros colocados"}
+    N4["Activar bFaseLetreroCompleta"]
+    N5["Marcar área delimitada"]
+    Nno["Seguir guía al segundo destino"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 -->|Sí| N4
+    N4 --> N5
+    N3 -->|No| Nno
+    Nno -->|Reintentar| N1

@@ -1,0 +1,17 @@
+flowchart TD
+    N0["Pinza tomada y pieza seleccionada"]
+    N1["R oculta pieza original y colisión"]
+    N2["Mostrar fragmento en pinza"]
+    N3["Mirar tacho y depositar con R"]
+    N4["Ocultar representación e incrementar"]
+    N5{"Tres depósitos completados"}
+    N6["Marcar paso y habilitar toallas"]
+    Nno["Volver a recoger otra pieza"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 -->|Sí| N6
+    N5 -->|No| Nno
+    Nno -->|Reintentar| N1

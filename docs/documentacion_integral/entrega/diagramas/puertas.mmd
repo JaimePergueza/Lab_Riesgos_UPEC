@@ -1,0 +1,19 @@
+flowchart TD
+    N0["Entrar en volumen y mostrar prompt"]
+    N1["Pulsar E"]
+    N2{"Sin requisito o TieneEPPs verdadero"}
+    N3["Retirar prompt y reproducir gesto"]
+    N4["Esperar 0,33 segundos"]
+    N5["Timeline y Lerp abren la puerta"]
+    N6["Salir del volumen"]
+    N7["Timeline inversa cierra la puerta"]
+    Nno["Alerta EPP<br/>Mantener bloqueo"]
+    N0 --> N1
+    N1 --> N2
+    N2 -->|Sí| N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    N6 --> N7
+    N2 -->|No| Nno
+    Nno -->|Reintentar| N1

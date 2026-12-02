@@ -1,0 +1,9 @@
+flowchart TD
+    Config[Configuración y mapas] --> Game[GameMode y PlayerController]
+    Game --> Char[Personaje principal]
+    Char -->|consulta y modifica| Actors[Actores interactivos]
+    Char -->|presenta feedback| UI[UMG y multimedia]
+    VR[C++ opcional de VR] -->|adapta| Char
+    VR --> UI
+    Assets[Modelos texturas materiales audio y video] --> Actors
+    Assets --> UI

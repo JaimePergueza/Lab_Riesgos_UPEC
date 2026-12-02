@@ -1,0 +1,576 @@
+﻿ruta,tipo,formato_origen,fuentes,triangulos_guardados,vertices_guardados,lods,materiales,colision,nanite_asset,bytes
+/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple,SkeletalMesh,.fbx,D:/UE/depot/ArtSource/UE5/Characters/Mannequin/Manny/Rig/Manny_lod1.fbx,92178,48705,3,,,False,15825101
+/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple,SkeletalMesh,.fbx,D:/UE/depot/ArtSource/UE5/Characters/Mannequin/Quinn/Rig/UE5_Mannequin_Quinn_LOD1.fbx,87280,45993,3,,,False,16252577
+/Game/EPP/SM_EPPsCompleto,StaticMesh,Sin fuente registrada,,22813,20742,1,4,CTF_UseSimpleAndComplex,False,1048249
+/Game/EPP/guantes/guantederecho,StaticMesh,.fbx,D:/../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/EPP/guantes/guantederecho.fbx,1796,1755,1,1,CTF_UseSimpleAndComplex,True,977827
+/Game/EPP/guantes/output,StaticMesh,.fbx,D:/Copia de Lab_Riesgos_UPEC/Content/EPP/guantes/output.fbx,2016,1800,1,1,CTF_UseSimpleAndComplex,True,1295785
+/Game/Fab/AccesoriosLab/Beaker,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,732,368,1,1,CTF_UseSimpleAndComplex,True,334447
+/Game/Fab/AccesoriosLab/Boilig_Tube,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,2158,1122,1,1,CTF_UseSimpleAndComplex,True,833179
+/Game/Fab/AccesoriosLab/Buchner_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1458,729,1,1,CTF_UseSimpleAndComplex,True,580720
+/Game/Fab/AccesoriosLab/Chromatography_Column,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,2356,1208,1,1,CTF_UseSimpleAndComplex,True,1237402
+/Game/Fab/AccesoriosLab/Chromatography_Column2,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1500,754,1,1,CTF_UseSimpleAndComplex,True,424372
+/Game/Fab/AccesoriosLab/Claisen_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,2888,1480,1,1,CTF_UseSimpleAndComplex,True,1508686
+/Game/Fab/AccesoriosLab/Erlenmayer_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,658,331,1,1,CTF_UseSimpleAndComplex,True,404643
+/Game/Fab/AccesoriosLab/Filter_Tunnel,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,612,306,1,1,CTF_UseSimpleAndComplex,True,481109
+/Game/Fab/AccesoriosLab/Florence_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1984,1049,1,1,CTF_UseSimpleAndComplex,True,1122194
+/Game/Fab/AccesoriosLab/Friedrichs_Condenser,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,7776,4375,1,1,CTF_UseSimpleAndComplex,True,7658824
+/Game/Fab/AccesoriosLab/Friedrichs_Condernser2,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,702,351,1,1,CTF_UseSimpleAndComplex,True,328307
+/Game/Fab/AccesoriosLab/Graduated_Cylinder,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,706,355,1,1,CTF_UseSimpleAndComplex,True,544612
+/Game/Fab/AccesoriosLab/Graduated_Pipette,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,468,234,1,1,CTF_UseSimpleAndComplex,True,383523
+/Game/Fab/AccesoriosLab/Kjeldahl_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1642,871,1,1,CTF_UseSimpleAndComplex,True,1126817
+/Game/Fab/AccesoriosLab/Nut,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1548,1579,1,1,CTF_UseSimpleAndComplex,True,133110
+/Game/Fab/AccesoriosLab/Pear-Shaped_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,936,470,1,1,CTF_UseSimpleAndComplex,True,775157
+/Game/Fab/AccesoriosLab/Plane,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,256,165,1,1,CTF_UseSimpleAndComplex,True,76808
+/Game/Fab/AccesoriosLab/Retort_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,2048,1075,1,1,CTF_UseSimpleAndComplex,True,1503298
+/Game/Fab/AccesoriosLab/Round-Bottomed_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1590,857,1,1,CTF_UseSimpleAndComplex,True,1116544
+/Game/Fab/AccesoriosLab/Schlenk_Flask1,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,2978,1540,1,1,CTF_UseSimpleAndComplex,True,1394255
+/Game/Fab/AccesoriosLab/Schlenk_Flask2,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,3240,1620,1,1,CTF_UseSimpleAndComplex,True,240711
+/Game/Fab/AccesoriosLab/Seperating_Funnel,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1512,752,1,1,CTF_UseSimpleAndComplex,True,922252
+/Game/Fab/AccesoriosLab/Seperating_Funnel2,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,748,376,1,1,CTF_UseSimpleAndComplex,True,561884
+/Game/Fab/AccesoriosLab/Seperating_Funnel3,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,398,210,1,1,CTF_UseSimpleAndComplex,True,134666
+/Game/Fab/AccesoriosLab/Seperating_Funnel4,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,375,197,1,1,CTF_UseSimpleAndComplex,True,135144
+/Game/Fab/AccesoriosLab/Straus_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,3746,1947,1,1,CTF_UseSimpleAndComplex,True,1599598
+/Game/Fab/AccesoriosLab/Straus_Flask2_,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1968,988,1,1,CTF_UseSimpleAndComplex,True,409434
+/Game/Fab/AccesoriosLab/Test_Tube,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,634,440,1,1,CTF_UseSimpleAndComplex,True,780631
+/Game/Fab/AccesoriosLab/Thiele_Tube,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,6796,3464,1,1,CTF_UseSimpleAndComplex,True,1051585
+/Game/Fab/AccesoriosLab/Thistle_Tunnel,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,2464,1269,1,1,CTF_UseSimpleAndComplex,True,1119798
+/Game/Fab/AccesoriosLab/Volumetric_Flask,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1682,886,1,1,CTF_UseSimpleAndComplex,True,1002176
+/Game/Fab/AccesoriosLab/Volumetric_Pipette,StaticMesh,.fbx,C:/Users/jaime/Videos/AccesoriosLab.fbx,1242,666,1,1,CTF_UseSimpleAndComplex,True,1327576
+/Game/Fab/Ascensor/elevator+doors+3d+model,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/ascensor/elevator+doors+3d+model.fbx,365,450,1,1,CTF_UseSimpleAndComplex,True,23506258
+/Game/Fab/Ascensor/output,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/ascensor/output.fbx,5251,5922,1,1,CTF_UseSimpleAndComplex,True,1804543
+/Game/Fab/Autoclave/AutoclavePequeño/StaticMeshes/AutoclavePequeño,StaticMesh,.glb,D:/ASSETS/Autoclave/AutoclavePequeño.glb,25506,35811,1,1,CTF_UseSimpleAndComplex,True,121219306
+/Game/Fab/Autoclave/EsteSi,StaticMesh,.fbx,C:/Users/jaime/Music/EsteSi.fbx,497326,294484,1,1,CTF_UseSimpleAndComplex,False,18775832
+/Game/Fab/BataLab,StaticMesh,.fbx,D:/../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/EPP/BataLab.fbx,6023,4766,1,1,CTF_UseSimpleAndComplex,True,37436650
+/Game/Fab/CabinaFlujoLaminar/cabinadeflujolaminar,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/cabinadeflujolamiar/cabinadeflujolaminar.fbx,3240,3164,1,1,CTF_UseSimpleAndComplex,True,41962758
+/Game/Fab/Cocina/kitchen_scale_3d_model/StaticMeshes/Cocina,StaticMesh,.fbx,C:/Users/jaime/Videos/Cocina.fbx,361,333,1,9,CTF_UseSimpleAndComplex,True,125709
+/Game/Fab/Cocina/kitchen_scale_3d_model/StaticMeshes/kitchen_scale_3d_model,StaticMesh,.glb,C:/Users/jaime/AppData/Local/Temp/FabLibrary/190143c7-53a9-4ce8-8523-36d25f22f1ff/kitchen_scale_3d_model.glb,27981,16775,1,5,CTF_UseSimpleAndComplex,False,760768
+/Game/Fab/Cuartos/AutoVertical/StaticMeshes/AutoVertical,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/AutoVertical.glb,312866,180919,1,1,CTF_UseSimpleAndComplex,False,9290079
+/Game/Fab/Cuartos/Autoclave/Autoclave/StaticMeshes/Autoclave,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Autoclave.glb,887702,506222,1,1,CTF_UseSimpleAndComplex,False,27022843
+/Game/Fab/Cuartos/CajaEsterilizada/StaticMeshes/CajaEsterilizada,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/CajaEsterilizada.glb,7426,9006,1,1,CTF_UseSimpleAndComplex,True,9157186
+/Game/Fab/Cuartos/CarrodeTransporte/StaticMeshes/CarrodeTransporte,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/CarrodeTransporte.glb,479256,269076,1,1,CTF_UseSimpleAndComplex,False,14417559
+/Game/Fab/Cuartos/CuartoLimpi/Biohazar/StaticMeshes/Biohazar,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/Biohazar.glb,13016,13726,1,1,CTF_UseSimpleAndComplex,True,18898366
+/Game/Fab/Cuartos/CuartoLimpi/CepillosLipieza/StaticMeshes/CepillosLipieza,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/CepillosLipieza.glb,21814,26707,1,1,CTF_UseSimpleAndComplex,True,28475912
+/Game/Fab/Cuartos/CuartoLimpi/Dtergente/StaticMeshes/Dtergente,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/Dtergente.glb,2384,2821,1,1,CTF_UseSimpleAndComplex,True,5437487
+/Game/Fab/Cuartos/CuartoLimpi/Lavabo/StaticMeshes/Lavabo,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/Lavabo.glb,10174,12463,1,1,CTF_UseSimpleAndComplex,True,23616137
+/Game/Fab/Cuartos/CuartoLimpi/MangeraAgua/StaticMeshes/MangeraAgua,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/MangeraAgua.glb,245220,145664,1,1,CTF_UseSimpleAndComplex,False,7503056
+/Game/Fab/Cuartos/CuartoLimpi/MesaMetalica/StaticMeshes/MesaMetalica,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/MesaMetalica.glb,3830,4488,1,1,CTF_UseSimpleAndComplex,True,6253234
+/Game/Fab/Cuartos/CuartoLimpi/PPE/StaticMeshes/PPE,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/PPE.glb,16264,19140,1,1,CTF_UseSimpleAndComplex,True,28034320
+/Game/Fab/Cuartos/CuartoLimpi/TachoBiohazr/StaticMeshes/TachoBiohazr,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/TachoBiohazr.glb,23716,28581,1,1,CTF_UseSimpleAndComplex,True,50619632
+/Game/Fab/Cuartos/CuartoLimpi/Ultrasonico/StaticMeshes/Ultrasonico,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Limpieza/Ultrasonico.glb,9066,10033,1,1,CTF_UseSimpleAndComplex,True,21779332
+/Game/Fab/Cuartos/EstanteriaVacia/StaticMeshes/EstanteriaVacia,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/EstanteriaVacia.glb,1559688,930484,1,1,CTF_UseSimpleAndComplex,False,53593606
+/Game/Fab/Cuartos/Esterilizadora/StaticMeshes/Esterilizadora,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/Esterilizadora.glb,48520,59848,1,1,CTF_UseSimpleAndComplex,True,62999291
+/Game/Fab/Cuartos/SelladoraTermica/StaticMeshes/SelladoraTermica,StaticMesh,.glb,../../../../../ASSETS/CuartosLA/SelladoraTermica.glb,14016,17236,1,1,CTF_UseSimpleAndComplex,True,22765990
+/Game/Fab/EscenaLimpieza/EstacionDerrames/ManchaDeLiquido/StaticMeshes/ManchaDeLiquido,StaticMesh,.glb,D:/ASSETS/EscenaLimpieza/ManchaDeLiquido.glb,543580,376296,1,1,CTF_UseSimpleAndComplex,False,7696699
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_001,StaticMesh,.glb,D:/ASSETS/MatrasRotaaglb.glb,133598,400134,1,1,CTF_UseSimpleAndComplex,False,4234136
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_002,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,60264,180709,1,1,CTF_UseSimpleAndComplex,False,1730959
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_003,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,4600,13796,1,1,CTF_UseSimpleAndComplex,False,221190
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_004,StaticMesh,.glb,D:/ASSETS/MatrasRotaaglb.glb,97783,292935,1,1,CTF_UseSimpleAndComplex,False,2721534
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_005,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,12,34,1,1,CTF_UseSimpleAndComplex,False,71131
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_006,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,4,12,1,1,CTF_UseSimpleAndComplex,False,70537
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_007,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,20,60,1,1,CTF_UseSimpleAndComplex,False,71402
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_008,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,20,60,1,1,CTF_UseSimpleAndComplex,False,71565
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_009,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,1078,3234,1,1,CTF_UseSimpleAndComplex,False,104291
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_010,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,4,12,1,1,CTF_UseSimpleAndComplex,False,70526
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_011,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,1396,4188,1,1,CTF_UseSimpleAndComplex,False,115322
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_012,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,12,28,1,1,CTF_UseSimpleAndComplex,False,70993
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_013,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,12,32,1,1,CTF_UseSimpleAndComplex,False,71118
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_014,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,1608,4824,1,1,CTF_UseSimpleAndComplex,False,121591
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_015,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,12,36,1,1,CTF_UseSimpleAndComplex,False,71095
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_016,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,58,172,1,1,CTF_UseSimpleAndComplex,False,73051
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_017,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,2554,7662,1,1,CTF_UseSimpleAndComplex,False,151558
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_018,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,1110,3330,1,1,CTF_UseSimpleAndComplex,False,103014
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_019,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,12,34,1,1,CTF_UseSimpleAndComplex,False,71251
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_020,StaticMesh,.glb,D:/ASSETS/MatrasRotaaglb.glb,25278,75689,1,1,CTF_UseSimpleAndComplex,False,861144
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_021,StaticMesh,.glb,D:/ASSETS/MatrasRotaaglb.glb,12922,38730,1,1,CTF_UseSimpleAndComplex,False,504021
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_035,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,1562,4686,1,1,CTF_UseSimpleAndComplex,False,121139
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_078,StaticMesh,.glb,D:/ASSETS/MatrasRotaaglb.glb,116148,348122,1,1,CTF_UseSimpleAndComplex,False,3242222
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_080,StaticMesh,.glb,D:/ASSETS/MatrasRotaaglb.glb,269100,807100,1,1,CTF_UseSimpleAndComplex,False,7481623
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_081,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,12,32,1,1,CTF_UseSimpleAndComplex,False,71127
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_083,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,1152,3456,1,1,CTF_UseSimpleAndComplex,False,107652
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_088,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,798,2394,1,1,CTF_UseSimpleAndComplex,False,95737
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_090,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,800,2400,1,1,CTF_UseSimpleAndComplex,False,95840
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_091,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,58,174,1,1,CTF_UseSimpleAndComplex,False,73215
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_092,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,510,1530,1,1,CTF_UseSimpleAndComplex,False,87282
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_093,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,186,558,1,1,CTF_UseSimpleAndComplex,False,77261
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_094,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,20,58,1,1,CTF_UseSimpleAndComplex,False,71716
+/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_095,StaticMesh,.glb,../../../../../ASSETS/MatrasRotaaglb.glb,14,42,1,1,CTF_UseSimpleAndComplex,False,71409
+/Game/Fab/EscenaLimpieza/EstacionDerrames/PapelArrugado/StaticMeshes/PapelArrugado,StaticMesh,.glb,D:/ASSETS/EscenaLimpieza/PapelArrugado.glb,15780,14456,1,1,CTF_UseSimpleAndComplex,True,39840707
+/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/StaticMeshes/PinzaRecoger,StaticMesh,.glb,D:/ASSETS/EscenaLimpieza/PinzaRecoger.glb,58422,38829,1,1,CTF_UseSimpleAndComplex,False,1839502
+/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/StaticMeshes/TachoCortopun,StaticMesh,.glb,D:/ASSETS/EscenaLimpieza/TachoCortopun.glb,295053,168442,1,1,CTF_UseSimpleAndComplex,False,11821076
+/Game/Fab/EscenaLimpieza/EstacionDerrames/hojaderollo/StaticMeshes/hojaderollo,StaticMesh,.glb,../../../../../ASSETS/EscenaLimpieza/hojaderollo.glb,5532,5396,1,1,CTF_UseSimpleAndComplex,False,207258
+/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/StaticMeshes/toallas,StaticMesh,.glb,D:/ASSETS/EscenaLimpieza/toallas.glb,97163,64797,1,1,CTF_UseSimpleAndComplex,False,3093311
+/Game/Fab/EscenaLimpieza/LetreroPeligro/StaticMeshes/LetreroPeligro,StaticMesh,.glb,D:/ASSETS/EscenaLimpieza/LetreroPeligro.glb,266232,298421,1,1,CTF_UseSimpleAndComplex,False,4111917
+/Game/Fab/Extinto/theappxr_Estintore_powder_NODRACO_standard/StaticMeshes/theappxr_Estintore_powder_NODRACO_standard,StaticMesh,.glb,C:/Users/jaime/AppData/Local/Temp/FabLibrary/769f250e-8941-4eb4-941e-4f681041a538/powder_fire_extinguisher_low_poly_extracted/source/theappxr_Estintore_powder_NODRACO_standard.glb,4934,4371,1,1,CTF_UseSimpleAndComplex,False,268193
+/Game/Fab/Gorro/gorro,StaticMesh,.fbx,D:/../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/EPP/gorro.fbx,6944,4290,1,1,CTF_UseSimpleAndComplex,True,36119994
+/Game/Fab/Guantes/GuantesTermicos/StaticMeshes/GuantesTermicos,StaticMesh,.glb,D:/ASSETS/Guantes/GuantesTermicos.glb,10219,8527,1,1,CTF_UseSimpleAndComplex,False,504680
+/Game/Fab/InstrumentosLab/AgarNutri/StaticMeshes/AgarNutri,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/AgarNutri.glb,28089,21401,1,1,CTF_UseSimpleAndComplex,False,893125
+/Game/Fab/InstrumentosLab/Aguagotero/StaticMeshes/Aguagotero,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/Aguagotero.glb,167258,97524,1,1,CTF_UseSimpleAndComplex,False,5523478
+/Game/Fab/InstrumentosLab/BHIAGAR/StaticMeshes/BHIAGAR,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/BHIAGAR.glb,28698,20200,1,1,CTF_UseSimpleAndComplex,False,885249
+/Game/Fab/InstrumentosLab/Bacteriologica/StaticMeshes/Bacteriologica,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/Bacteriologica.glb,27730,20684,1,1,CTF_UseSimpleAndComplex,False,1000360
+/Game/Fab/InstrumentosLab/BotellaQuimi/StaticMeshes/BotellaQuimi,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/BotellaQuimi.glb,165000,94544,1,1,CTF_UseSimpleAndComplex,False,5433591
+/Game/Fab/InstrumentosLab/CajaGuantes/StaticMeshes/CajaGuantes,StaticMesh,.glb,D:/ASSETS/Instrumentos/CajaGuantes.glb,425094,242525,1,1,CTF_UseSimpleAndComplex,False,14847428
+/Game/Fab/InstrumentosLab/Espatula/StaticMeshes/Espatula,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/Espatula.glb,17292,12248,1,1,CTF_UseSimpleAndComplex,False,613857
+/Game/Fab/InstrumentosLab/Glucosa/StaticMeshes/Glucosa,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/Glucosa.glb,27348,20486,1,1,CTF_UseSimpleAndComplex,False,884422
+/Game/Fab/InstrumentosLab/Gotero/StaticMeshes/Gotero,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/Gotero.glb,51696,31735,1,1,CTF_UseSimpleAndComplex,False,1650868
+/Game/Fab/InstrumentosLab/MHA/StaticMeshes/MHA,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/MHA.glb,27771,20202,1,1,CTF_UseSimpleAndComplex,False,984948
+/Game/Fab/InstrumentosLab/MacConkeyAgar/StaticMeshes/MacConkeyAgar,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/MacConkeyAgar.glb,28127,22829,1,1,CTF_UseSimpleAndComplex,False,984265
+/Game/Fab/InstrumentosLab/MicroPipeta/StaticMeshes/MicroPipeta,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/MicroPipeta.glb,66932,40475,1,1,CTF_UseSimpleAndComplex,False,2300421
+/Game/Fab/InstrumentosLab/Mtrazz/StaticMeshes/Mtrazz,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/Mtrazz.glb,188808,109059,1,1,CTF_UseSimpleAndComplex,False,6556940
+/Game/Fab/InstrumentosLab/NaCl/StaticMeshes/NaCl,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/NaCl.glb,28074,22271,1,1,CTF_UseSimpleAndComplex,False,1013870
+/Game/Fab/InstrumentosLab/PDA/StaticMeshes/PDA,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/PDA.glb,28710,21268,1,1,CTF_UseSimpleAndComplex,False,987681
+/Game/Fab/InstrumentosLab/Peptona/StaticMeshes/Peptona,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/Peptona.glb,28065,23104,1,1,CTF_UseSimpleAndComplex,False,1013956
+/Game/Fab/InstrumentosLab/SDA/StaticMeshes/SDA,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/SDA.glb,28357,19822,1,1,CTF_UseSimpleAndComplex,False,877483
+/Game/Fab/InstrumentosLab/StandLab/StaticMeshes/StandLab,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/StandLab.glb,128944,75335,1,1,CTF_UseSimpleAndComplex,False,4198557
+/Game/Fab/InstrumentosLab/TSA/StaticMeshes/TSA,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/TSA.glb,27557,20455,1,1,CTF_UseSimpleAndComplex,False,1036688
+/Game/Fab/InstrumentosLab/VasoLab/StaticMeshes/VasoLab,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/VasoLab.glb,244712,138286,1,1,CTF_UseSimpleAndComplex,False,8357998
+/Game/Fab/InstrumentosLab/YPDS/StaticMeshes/YPDS,StaticMesh,.glb,../../../../../ASSETS/Instrumentos/YPDS.glb,28217,21420,1,1,CTF_UseSimpleAndComplex,False,988911
+/Game/Fab/Laboratory_Glasswares_Pack/laboratoryglasswarespack,StaticMesh,.fbx,C:/Users/jaime/AppData/Local/Temp/FabLibrary/c0f60d9a-3bcf-45cf-900b-efdef321ffa2/laboratoryglasswarespack.fbx,26080,13894,1,1,CTF_UseSimpleAndComplex,False,802473
+/Game/Fab/LabsAssets/Barandal/StaticMeshes/Barandal,StaticMesh,.glb,../../../../../ASSETS/Barandal.glb,5080,2688,1,1,CTF_UseSimpleAndComplex,False,217880
+/Game/Fab/LabsAssets/Lab1/Circle,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,262,133,1,1,CTF_UseSimpleAndComplex,True,225389
+/Game/Fab/LabsAssets/Lab1/Circle_001,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1424,714,1,1,CTF_UseSimpleAndComplex,True,1163467
+/Game/Fab/LabsAssets/Lab1/Circle_002,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1402,703,1,1,CTF_UseSimpleAndComplex,True,1165755
+/Game/Fab/LabsAssets/Lab1/Circle_003,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,953,526,1,1,CTF_UseSimpleAndComplex,True,922461
+/Game/Fab/LabsAssets/Lab1/Circle_004,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,931,523,1,1,CTF_UseSimpleAndComplex,True,814413
+/Game/Fab/LabsAssets/Lab1/Circle_005,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,965,533,1,1,CTF_UseSimpleAndComplex,True,875234
+/Game/Fab/LabsAssets/Lab1/Circle_006,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1412,708,1,1,CTF_UseSimpleAndComplex,True,1163767
+/Game/Fab/LabsAssets/Lab1/Circle_007,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1106,832,1,1,CTF_UseSimpleAndComplex,True,1600940
+/Game/Fab/LabsAssets/Lab1/Circle_008,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,256,130,1,1,CTF_UseSimpleAndComplex,True,228464
+/Game/Fab/LabsAssets/Lab1/Circle_009,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1654,932,1,1,CTF_UseSimpleAndComplex,True,4493019
+/Game/Fab/LabsAssets/Lab1/Circle_010,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1070,537,1,1,CTF_UseSimpleAndComplex,True,298828
+/Game/Fab/LabsAssets/Lab1/Circle_011,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1376,690,1,1,CTF_UseSimpleAndComplex,True,1190338
+/Game/Fab/LabsAssets/Lab1/Circle_012,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,924,515,1,1,CTF_UseSimpleAndComplex,True,935224
+/Game/Fab/LabsAssets/Lab1/Circle_013,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1426,715,1,1,CTF_UseSimpleAndComplex,True,1191932
+/Game/Fab/LabsAssets/Lab1/Circle_014,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,316,160,1,1,CTF_UseSimpleAndComplex,True,242557
+/Game/Fab/LabsAssets/Lab1/Circle_015,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,949,525,1,1,CTF_UseSimpleAndComplex,True,927299
+/Game/Fab/LabsAssets/Lab1/Circle_016,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1418,711,1,1,CTF_UseSimpleAndComplex,True,1173829
+/Game/Fab/LabsAssets/Lab1/Circle_017,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,963,537,1,1,CTF_UseSimpleAndComplex,True,821687
+/Game/Fab/LabsAssets/Lab1/Circle_018,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1432,718,1,1,CTF_UseSimpleAndComplex,True,1190483
+/Game/Fab/LabsAssets/Lab1/Circle_019,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,412,206,1,1,CTF_UseSimpleAndComplex,True,641376
+/Game/Fab/LabsAssets/Lab1/Circle_020,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,332,166,1,1,CTF_UseSimpleAndComplex,True,645120
+/Game/Fab/LabsAssets/Lab1/Circle_021,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1244,800,1,1,CTF_UseSimpleAndComplex,True,2578649
+/Game/Fab/LabsAssets/Lab1/Circle_022,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,412,208,1,1,CTF_UseSimpleAndComplex,True,231502
+/Game/Fab/LabsAssets/Lab1/Circle_023,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,964,533,1,1,CTF_UseSimpleAndComplex,True,922291
+/Game/Fab/LabsAssets/Lab1/Circle_024,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1416,710,1,1,CTF_UseSimpleAndComplex,True,1163028
+/Game/Fab/LabsAssets/Lab1/Circle_025,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,941,528,1,1,CTF_UseSimpleAndComplex,True,813453
+/Game/Fab/LabsAssets/Lab1/Circle_026,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1392,698,1,1,CTF_UseSimpleAndComplex,True,1165345
+/Game/Fab/LabsAssets/Lab1/Circle_027,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,256,130,1,1,CTF_UseSimpleAndComplex,True,225387
+/Game/Fab/LabsAssets/Lab1/Circle_028,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,947,524,1,1,CTF_UseSimpleAndComplex,True,923398
+/Game/Fab/LabsAssets/Lab1/Circle_029,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1408,706,1,1,CTF_UseSimpleAndComplex,True,1165644
+/Game/Fab/LabsAssets/Lab1/Circle_030,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,368,184,1,1,CTF_UseSimpleAndComplex,True,643995
+/Game/Fab/LabsAssets/Lab1/Circle_031,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,912,458,1,1,CTF_UseSimpleAndComplex,True,201126
+/Game/Fab/LabsAssets/Lab1/Circle_032,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,424,214,1,1,CTF_UseSimpleAndComplex,True,93727
+/Game/Fab/LabsAssets/Lab1/Circle_033,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,910,457,1,1,CTF_UseSimpleAndComplex,True,201489
+/Game/Fab/LabsAssets/Lab1/Circle_034,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,422,213,1,1,CTF_UseSimpleAndComplex,True,93763
+/Game/Fab/LabsAssets/Lab1/Circle_035,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,726,365,1,1,CTF_UseSimpleAndComplex,True,842200
+/Game/Fab/LabsAssets/Lab1/Circle_036,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,306,155,1,1,CTF_UseSimpleAndComplex,True,563084
+/Game/Fab/LabsAssets/Lab1/Circle_037,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,406,205,1,1,CTF_UseSimpleAndComplex,True,231874
+/Game/Fab/LabsAssets/Lab1/Circle_038,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,412,208,1,1,CTF_UseSimpleAndComplex,True,232315
+/Game/Fab/LabsAssets/Lab1/Circle_039,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,404,204,1,1,CTF_UseSimpleAndComplex,True,234075
+/Game/Fab/LabsAssets/Lab1/Circle_040,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,404,204,1,1,CTF_UseSimpleAndComplex,True,234024
+/Game/Fab/LabsAssets/Lab1/Cube,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,255,370,1,1,CTF_UseSimpleAndComplex,True,85252
+/Game/Fab/LabsAssets/Lab1/Helix,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1763,1035,1,1,CTF_UseSimpleAndComplex,True,1544274
+/Game/Fab/LabsAssets/Lab1/Plane,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,160,105,1,1,CTF_UseSimpleAndComplex,True,74626
+/Game/Fab/LabsAssets/Lab1/Plane_001,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,84,92,1,1,CTF_UseSimpleAndComplex,True,73987
+/Game/Fab/LabsAssets/Lab1/Sphere,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,624,417,1,1,CTF_UseSimpleAndComplex,True,387029
+/Game/Fab/LabsAssets/Lab1/Sphere_001,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,514,336,1,1,CTF_UseSimpleAndComplex,True,2645858
+/Game/Fab/LabsAssets/Lab1/Sphere_002,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,990,579,1,1,CTF_UseSimpleAndComplex,True,4409945
+/Game/Fab/LabsAssets/Lab1/Sphere_003,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,822,431,1,1,CTF_UseSimpleAndComplex,True,701780
+/Game/Fab/LabsAssets/Lab1/Sphere_004,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,6482,3319,1,1,CTF_UseSimpleAndComplex,True,1294315
+/Game/Fab/LabsAssets/Lab1/Sphere_005,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,810,429,1,1,CTF_UseSimpleAndComplex,True,692737
+/Game/Fab/LabsAssets/Lab1/Sphere_006,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,6182,3163,1,1,CTF_UseSimpleAndComplex,True,1281105
+/Game/Fab/LabsAssets/Lab1/Sphere_007,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1702,905,1,1,CTF_UseSimpleAndComplex,True,351648
+/Game/Fab/LabsAssets/Lab1/Sphere_008,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,2020,1062,1,1,CTF_UseSimpleAndComplex,True,323970
+/Game/Fab/LabsAssets/Lab1/Sphere_009,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,510,308,1,1,CTF_UseSimpleAndComplex,True,2486796
+/Game/Fab/LabsAssets/Lab1/Sphere_010,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,2054,1081,1,1,CTF_UseSimpleAndComplex,True,348997
+/Game/Fab/LabsAssets/Lab1/Sphere_011,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1286,789,1,1,CTF_UseSimpleAndComplex,True,5339916
+/Game/Fab/LabsAssets/Lab1/Sphere_012,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,520,320,1,1,CTF_UseSimpleAndComplex,True,1937702
+/Game/Fab/LabsAssets/Lab1/Sphere_013,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,384,249,1,1,CTF_UseSimpleAndComplex,True,1723590
+/Game/Fab/LabsAssets/Lab1/Sphere_014,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,330,221,1,1,CTF_UseSimpleAndComplex,True,1731414
+/Game/Fab/LabsAssets/Lab1/Sphere_015,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,384,264,1,1,CTF_UseSimpleAndComplex,True,3272623
+/Game/Fab/LabsAssets/Lab1/Sphere_016,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,538,299,1,1,CTF_UseSimpleAndComplex,True,1404069
+/Game/Fab/LabsAssets/Lab1/Sphere_017,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,338,193,1,1,CTF_UseSimpleAndComplex,True,372523
+/Game/Fab/LabsAssets/Lab1/Sphere_018,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,326,182,1,1,CTF_UseSimpleAndComplex,True,373210
+/Game/Fab/LabsAssets/Lab1/Sphere_019,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1288,663,1,1,CTF_UseSimpleAndComplex,True,3426240
+/Game/Fab/LabsAssets/Lab1/Sphere_020,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1352,711,1,1,CTF_UseSimpleAndComplex,True,1280837
+/Game/Fab/LabsAssets/Lab1/Sphere_021,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,526,316,1,1,CTF_UseSimpleAndComplex,True,1939060
+/Game/Fab/LabsAssets/Lab1/Sphere_022,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,1956,1015,1,1,CTF_UseSimpleAndComplex,True,2693731
+/Game/Fab/LabsAssets/Lab1/Spiral,StaticMesh,.fbx,C:/Users/jaime/Videos/uploads_files_4315999_ChemistryLaboratory.fbx,2481,1458,1,1,CTF_UseSimpleAndComplex,True,9249859
+/Game/Fab/Lamparas/SM_LamparasPasillo,StaticMesh,Sin fuente registrada,,810,1056,1,2,CTF_UseSimpleAndComplex,False,45220
+/Game/Fab/LockerV2/locker/StaticMeshes/locker,StaticMesh,.glb,C:/Users/jaime/Downloads/locker.glb,373,651,1,1,CTF_UseSimpleAndComplex,True,133513
+/Game/Fab/Lockers_wooden_shelf/M_C_C1,StaticMesh,.fbx,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/M.C.C.fbx,234,368,1,1,CTF_UseSimpleAndComplex,False,77544
+/Game/Fab/Lockers_wooden_shelf/M_C_C_obj,StaticMesh,.obj,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/M.C.C_obj.obj,234,368,1,1,CTF_UseSimpleAndComplex,False,74140
+/Game/Fab/Lockers_wooden_shelf/M_O_C,StaticMesh,.obj,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/M.O.C.obj,234,368,1,1,CTF_UseSimpleAndComplex,False,74877
+/Game/Fab/Lockers_wooden_shelf/M_O_C_fbx,StaticMesh,.fbx,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/M.O.C_fbx.fbx,353,518,1,2,CTF_UseComplexAsSimple,False,88612
+/Game/Fab/Lockers_wooden_shelf/M_W_O_C1,StaticMesh,.fbx,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/M.W.O.C.fbx,334,546,1,1,CTF_UseSimpleAndComplex,False,82001
+/Game/Fab/Lockers_wooden_shelf/M_W_O_C_obj,StaticMesh,.obj,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/M.W.O.C_obj.obj,334,546,1,1,CTF_UseSimpleAndComplex,False,77019
+/Game/Fab/Lockers_wooden_shelf/metal_box1,StaticMesh,.fbx,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/metal box.fbx,474,730,1,1,CTF_UseSimpleAndComplex,False,85643
+/Game/Fab/Lockers_wooden_shelf/metal_box_obj,StaticMesh,.obj,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/metal box_obj.obj,474,730,1,1,CTF_UseSimpleAndComplex,False,78995
+/Game/Fab/Lockers_wooden_shelf/rack1,StaticMesh,.fbx,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/rack.fbx,898,1406,1,1,CTF_UseSimpleAndComplex,False,105988
+/Game/Fab/Lockers_wooden_shelf/rack_obj,StaticMesh,.obj,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/619448b8-6793-4370-97d2-6665e3be57b2/lockers_wooden_shelf_extracted/Lockers wooden shelf/Mesh/rack_obj.obj,898,1406,1,1,CTF_UseSimpleAndComplex,False,89035
+/Game/Fab/Marble_Bench___Banco_em_Marmore/bancomarmore/StaticMeshes/bancomarmore,StaticMesh,.glb,C:/Users/jaime/AppData/Local/Temp/FabLibrary/425ba0db-b8c7-45f3-ad73-9d882e167a1e/bancomarmore.glb,108,208,1,1,CTF_UseSimpleAndComplex,False,87646
+/Game/Fab/Mascarilla/mascarilla,StaticMesh,.fbx,D:/../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/EPP/mascarilla.fbx,5972,6547,1,1,CTF_UseSimpleAndComplex,True,36439891
+/Game/Fab/Megascans/3D/Wooden_Shelf_vlwmahl/High/vlwmahl_tier_1/StaticMeshes/vlwmahl_tier_1,StaticMesh,.gltf,C:/Users/jaime/AppData/Local/Temp/FabLibrary/7888c588-0240-4f4e-b2c8-78b96548b6ba/wooden_shelf_vlwmahl_ue_high_extracted/vlwmahl_tier_1.gltf,842,689,1,1,CTF_UseSimpleAndComplex,True,723929
+/Game/Fab/Mesa/BACK,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,12,14,1,1,CTF_UseSimpleAndComplex,True,68661
+/Game/Fab/Mesa/BASE,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,24,16,1,1,CTF_UseSimpleAndComplex,True,71555
+/Game/Fab/Mesa/BODY,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,219,129,1,1,CTF_UseSimpleAndComplex,True,76320
+/Game/Fab/Mesa/DOBRADIÇA,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,255,235,1,1,CTF_UseSimpleAndComplex,True,79089
+/Game/Fab/Mesa/DOBRADIÇA_001,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,149,124,1,1,CTF_UseSimpleAndComplex,True,74480
+/Game/Fab/Mesa/DOBRADIÇA_002,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,149,124,1,1,CTF_UseSimpleAndComplex,True,74484
+/Game/Fab/Mesa/DOBRADIÇA_003,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,255,235,1,1,CTF_UseSimpleAndComplex,True,79237
+/Game/Fab/Mesa/DOBRADIÇA_004,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,255,235,1,1,CTF_UseSimpleAndComplex,True,78732
+/Game/Fab/Mesa/DOBRADIÇA_005,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,149,124,1,1,CTF_UseSimpleAndComplex,True,74370
+/Game/Fab/Mesa/DOBRADIÇA_006,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,255,235,1,1,CTF_UseSimpleAndComplex,True,78647
+/Game/Fab/Mesa/DOBRADIÇA_007,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,149,124,1,1,CTF_UseSimpleAndComplex,True,74332
+/Game/Fab/Mesa/DOOR,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,36,32,1,1,CTF_UseSimpleAndComplex,True,71207
+/Game/Fab/Mesa/DOOR_001,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,36,32,1,1,CTF_UseSimpleAndComplex,True,69912
+/Game/Fab/Mesa/EDGE_TAPE,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,15,27,1,1,CTF_UseSimpleAndComplex,True,69336
+/Game/Fab/Mesa/EDGE_TAPE_DOOR,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,8,8,1,1,CTF_UseSimpleAndComplex,True,69500
+/Game/Fab/Mesa/EDGE_TAPE_DOOR_001,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,8,8,1,1,CTF_UseSimpleAndComplex,True,68561
+/Game/Fab/Mesa/PULLER,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,256,146,1,1,CTF_UseSimpleAndComplex,True,78597
+/Game/Fab/Mesa/PULLER_001,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,256,146,1,1,CTF_UseSimpleAndComplex,True,77665
+/Game/Fab/Mesa/Plano,StaticMesh,.fbx,C:/Users/jaime/Videos/Mesa.fbx,2,4,1,1,CTF_UseSimpleAndComplex,True,68513
+/Game/Fab/NPC/IngCV/IngCarlita,SkeletalMesh,.fbx,../../../../../ASSETS/PersonajeNPC/IngCarlita.fbx,248337,143229,1,,,False,35226552
+/Game/Fab/NPC/Meshy_AI_Blue_Denim_T_Pose_biped_Character_output,SkeletalMesh,.fbx,../../../../../ASSETS/Meshy_AI_Blue_Denim_T_Pose_biped/Meshy_AI_Blue_Denim_T_Pose_biped_Character_output.fbx,212404,124320,1,,,False,30335607
+/Game/Fab/NPC/Profe/YoAnima,SkeletalMesh,.fbx,../../../../../Copia de Lab_Riesgos_UPEC/Content/Fab/NPC/Yo/../../../../../ASSETS/PersonajeNPC/YoAnima.fbx,106305,71387,1,,,False,16917728
+/Game/Fab/NPC/Profee/Meshy_AI_Female_Scientist_NPC__biped_Animation_Sitting_Answering_Questions_withSkin,SkeletalMesh,.fbx,../../../../../ASSETS/PersonajeNPC/Meshy_AI_Female_Scientist_NPC__biped/Meshy_AI_Female_Scientist_NPC__biped_Animation_Sitting_Answering_Questions_withSkin.fbx,100101,74961,1,,,False,17674415
+/Game/Fab/NPC/Profee/Meshy_AI_Female_Scientist_NPC__biped_Character_output,SkeletalMesh,.fbx,../../../../../ASSETS/PersonajeNPC/Meshy_AI_Female_Scientist_NPC__biped/Meshy_AI_Female_Scientist_NPC__biped_Character_output.fbx,100101,74962,1,,,False,17553207
+/Game/Fab/NPC/Remy,SkeletalMesh,.fbx,../../../../../ASSETS/PersonajeNPC/Remy.fbx,35196,21458,1,,,True,5216785
+/Game/Fab/Office_Chair/office_chair/StaticMeshes/office_chair,StaticMesh,.glb,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/e2ed2f67-4f5f-4068-9daa-98480f38161f/office_chair.glb,70190,41205,1,1,CTF_UseSimpleAndComplex,False,2199063
+/Game/Fab/Orthopedic_chair/orthopedic_chair/StaticMeshes/orthopedic_chair,StaticMesh,.glb,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/b539e4d1-87e2-4be3-8bd2-7657f4670432/orthopedic_chair.glb,5121,4244,1,8,CTF_UseSimpleAndComplex,False,318723
+/Game/Fab/Planta/free_livistona_chinensis_fan_palm/StaticMeshes/free_livistona_chinensis_fan_palm,StaticMesh,.glb,C:/Users/jaime/AppData/Local/Temp/FabLibrary/478c95c6-c8e4-4d44-9853-c4481d211d8a/free_livistona_chinensis_fan_palm.glb,61856,45255,1,2,CTF_UseSimpleAndComplex,False,2377073
+/Game/Fab/Puertas/puerta/PuertaLab/Circle_002_Circle,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/Puertas/puerta/StaticMeshes/PuertaLab.fbx,275,295,1,1,CTF_UseSimpleAndComplex,True,93557
+/Game/Fab/Puertas/puerta/PuertaLab/Plane_001,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/Puertas/puerta/StaticMeshes/PuertaLab.fbx,251,333,1,2,CTF_UseSimpleAndComplex,True,180873
+/Game/Fab/Puertas/puerta/PuertaLab/Plane_002,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/Puertas/puerta/StaticMeshes/PuertaLab.fbx,251,262,1,2,CTF_UseSimpleAndComplex,True,84600
+/Game/Fab/Puertas/puerta/SM_SM_PuertaCompleta,StaticMesh,Sin fuente registrada,,1744,1768,1,3,CTF_UseSimpleAndComplex,False,101461
+/Game/Fab/Puertas/puerta/SM_puertaInterGod,StaticMesh,Sin fuente registrada,,2052,1734,4,4,CTF_UseSimpleAndComplex,False,246231
+/Game/Fab/Puertas/puerta/StaticMeshes/puerta+de+madera+3d+model,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/Puertas/puerta/Blueprints/puerta+de+madera+3d+model.fbx,23918,57439,1,1,CTF_UseSimpleAndComplex,True,10646586
+/Game/Fab/Puertas/puerta/StaticMeshes/theappxr_PortaBianca_NODRACO_standard,StaticMesh,.glb,../../../../../../../../UnrealEngine/jaimetesis/Lab_Riesgos_UPEC/Content/Fab/WHITE_DOOR_LOW_POLY/theappxr_PortaBianca_NODRACO_standard/StaticMeshes/../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/4da1594c-4206-4b03-ad78-6f3d28109589/white_door_low_poly_extracted/source/theappxr_PortaBianca_NODRACO_standard.glb,632,1791,1,2,CTF_UseSimpleAndComplex,False,105870
+/Game/Fab/Vidrio_Lab/laboratoryglasswarespack,StaticMesh,.fbx,../../../../../../../../../../var/folders/04/1_n4zq_93jjbrwdqrgx8vmyw0000gn/T/FabLibrary/c0f60d9a-3bcf-45cf-900b-efdef321ffa2/laboratoryglasswarespack.fbx,26080,13894,1,1,CTF_UseSimpleAndComplex,False,800764
+/Game/Fab/locker,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/Materiales/locker.fbx,9294,12846,1,1,CTF_UseSimpleAndComplex,True,32314865
+/Game/Fab/locker_room_bench_free_model/StaticMeshes/locker_room_bench_free_model,StaticMesh,.glb,C:/Users/jaime/Downloads/locker_room_bench_free_model.glb,890,797,1,1,CTF_UseSimpleAndComplex,True,287666
+/Game/Fab/lockermetal/StaticMeshes/lockermetal,StaticMesh,.glb,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/Materiales/lockermetal.glb,6356,5305,1,1,CTF_UseSimpleAndComplex,True,37056760
+/Game/Fab/lockermetal/lockerepp,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/Fab/Materiales/lockerepp.fbx,5090,4706,1,1,CTF_UseSimpleAndComplex,True,32137389
+/Game/Fab/techo/SM_TechoPasillo,StaticMesh,Sin fuente registrada,,1806,1113,2,1,CTF_UseSimpleAndComplex,False,54432
+/Game/FirstPerson/Anims/Talking__1_,SkeletalMesh,.fbx,C:/Users/jaime/Downloads/Talking (1).fbx,212404,124259,1,,,False,31126755
+/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/StaticMeshes/Meshy_AI_Genera_un_cesto_para__0516031434_texture,StaticMesh,.glb,C:/Users/jaime/Downloads/Meshy_AI_Genera_un_cesto_para__0516031434_texture.glb,3300,3792,1,1,CTF_UseSimpleAndComplex,True,8192609
+/Game/Importados/cesto/Meshy_AI_Genera_un_cesto_para__0516013251_texture,StaticMesh,.fbx,C:/Users/jaime/Downloads/cesto/cesto/Meshy_AI_Genera_un_cesto_para__0516013251_texture.fbx,904727,546964,1,1,CTF_UseSimpleAndComplex,False,37658086
+/Game/Lab/Meshes/Enviroment/SM_Enviroment,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Entorno.fbx,694,581,4,3,CTF_UseSimpleAndComplex,False,42200
+/Game/Lab/Meshes/Enviroment/SM_Enviroment1,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Entorno1.fbx,286,474,4,3,CTF_UseSimpleAndComplex,,119966
+/Game/Lab/Meshes/SM_AnalyticalBalance,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/balanza1UE4.fbx,2146,1911,4,2,CTF_UseSimpleAndComplex,False,143059
+/Game/Lab/Meshes/SM_BalanceCover,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/balanza1TapaUE4.fbx,128,206,4,2,CTF_UseSimpleAndComplex,,90286
+/Game/Lab/Meshes/SM_Beaker,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Beaker.fbx,620,396,4,1,CTF_UseSimpleAndComplex,,110848
+/Game/Lab/Meshes/SM_Ceiling,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Ceiling.fbx,258,159,2,1,CTF_UseSimpleAndComplex,True,24410
+/Game/Lab/Meshes/SM_Ceiling_Aired,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Ceiling_Air.fbx,564,392,3,1,CTF_UseSimpleAndComplex,True,35306
+/Game/Lab/Meshes/SM_Ceiling_Lighted,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Ceiling_Light.fbx,258,159,2,2,CTF_UseSimpleAndComplex,True,25704
+/Game/Lab/Meshes/SM_Centrifuge,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/SM_Centrifuge1.fbx,3868,2806,4,1,CTF_UseSimpleAndComplex,False,231116
+/Game/Lab/Meshes/SM_CentrifugeCover,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/SM_CentrifugeCover.fbx,472,352,4,1,CTF_UseSimpleAndComplex,False,44485
+/Game/Lab/Meshes/SM_Dissecator,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Dissecator.fbx,2106,1305,4,2,CTF_UseSimpleAndComplex,,192236
+/Game/Lab/Meshes/SM_Distiller,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Destilador_UE4.fbx,6478,4452,4,3,CTF_UseSimpleAndComplex,,366664
+/Game/Lab/Meshes/SM_ErlenmeyerFlask,StaticMesh,.fbx,D:/ProyectosUE4/Lab/fbx/ErlenmeyerFlask.fbx,716,466,4,1,CTF_UseSimpleAndComplex,,114295
+/Game/Lab/Meshes/SM_Fridge,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/SM_Fridge.fbx,6816,5781,4,1,CTF_UseSimpleAndComplex,False,332116
+/Game/Lab/Meshes/SM_FridgeDoor,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/SM_FridgeDoor.fbx,1188,822,4,2,CTF_UseSimpleAndComplex,,161079
+/Game/Lab/Meshes/SM_GraduatedCylinder,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/GraduatedCylinder.fbx,338,255,4,1,CTF_UseSimpleAndComplex,,100548
+/Game/Lab/Meshes/SM_LabShelf,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/LabShelf_UE4.fbx,1756,1346,4,2,CTF_UseSimpleAndComplex,True,66849
+/Game/Lab/Meshes/SM_Microscope,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Microscopio_UE4.fbx,8338,6049,1,1,CTF_UseSimpleAndComplex,False,281547
+/Game/Lab/Meshes/SM_Press,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/presa1.fbx,2604,2223,4,1,CTF_UseSimpleAndComplex,False,145033
+/Game/Lab/Meshes/SM_StirringRod,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/StirringRod.fbx,144,135,4,1,CTF_UseSimpleAndComplex,,84159
+/Game/Lab/Meshes/SM_Stool,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Stool_UE4.fbx,3158,2554,4,1,CTF_UseSimpleAndComplex,False,185527
+/Game/Lab/Meshes/SM_TestTube,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/TestTube_UE4.fbx,236,172,4,1,CTF_UseSimpleAndComplex,,89426
+/Game/Lab/Meshes/SM_TestTubeHolder,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/TestTubeHolder_UE4.fbx,13124,10018,1,1,CTF_UseSimpleAndComplex,True,344677
+/Game/Lab/Meshes/SM_TestTubeHolderFullFilled,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/TestTubeHolderFullFilled.fbx,34124,27318,3,3,CTF_UseSimpleAndComplex,False,662292
+/Game/Lab/Meshes/SM_TestTubeHolderHalfFilled,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/TestTubeHolderHalfFilled_1.fbx,22784,17976,3,3,CTF_UseSimpleAndComplex,False,841024
+/Game/Lab/Meshes/SM_TestTubeHolderWIP,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/TestTubeHolderWIP_1.fbx,27316,20544,3,3,CTF_UseSimpleAndComplex,False,959884
+/Game/Lab/Meshes/SM_TestTube_Covered,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/TestTube_Tapado.fbx,420,346,4,3,CTF_UseSimpleAndComplex,,99942
+/Game/Lab/Meshes/SM_TestTube_Filled,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/TestTubeFilled.fbx,328,246,4,2,CTF_UseSimpleAndComplex,,95355
+/Game/Lab/Meshes/SM_UltrasonicCleaner,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/SM_UltrasonicCleaner1.fbx,2384,1705,4,1,CTF_UseSimpleAndComplex,True,92276
+/Game/Lab/Meshes/SM_UltrasonicCleanerCover,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/SM_UltrasonicCleanerCover.fbx,292,216,4,1,CTF_UseSimpleAndComplex,True,35084
+/Game/Lab/Meshes/SM_VortexMixer,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/AgitadorVortex_UE4.fbx,2472,1817,4,1,CTF_UseSimpleAndComplex,False,109897
+/Game/Lab/Meshes/SM_WaterBath,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/BanyoMaria_UE4.fbx,438,389,4,1,CTF_UseSimpleAndComplex,True,97949
+/Game/Lab/Meshes/SM_Window,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Window.fbx,2,4,4,3,CTF_UseSimpleAndComplex,False,28477
+/Game/Lab/Meshes/SM_Window1,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Window1.fbx,884,648,4,2,CTF_UseSimpleAndComplex,,137550
+/Game/Lab/Meshes/SM_Window2,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/Window2.fbx,884,648,4,2,CTF_UseSimpleAndComplex,False,59608
+/Game/Lab/Meshes/SM_Worktable,StaticMesh,.fbx,../../../../../ProyectosUE4/Lab/fbx/mesaDeTrabajo_UE4_2.fbx,2115,1810,4,1,CTF_UseSimpleAndComplex,True,142366
+/Game/LevelPrototyping/Interactable/Door/Meshes/SM_Door,StaticMesh,.fbx,SM_Door.fbx,12,24,1,1,CTF_UseSimpleAndComplex,True,59267
+/Game/LevelPrototyping/Interactable/Door/Meshes/SM_DoorFrame_Corner,StaticMesh,.fbx,SM_DoorFrame_Corner.fbx,252,196,1,1,CTF_UseSimpleAndComplex,True,86885
+/Game/LevelPrototyping/Interactable/Door/Meshes/SM_DoorFrame_Edge,StaticMesh,.fbx,SM_DoorFrame_Strt.fbx,36,48,1,1,CTF_UseSimpleAndComplex,True,69088
+/Game/LevelPrototyping/Interactable/JumpPad/Assets/Meshes/SM_CircularBand,StaticMesh,.fbx,SM_CircularBand.fbx,64,66,1,1,CTF_UseSimpleAndComplex,False,70608
+/Game/LevelPrototyping/Interactable/JumpPad/Assets/Meshes/SM_CircularGlow,StaticMesh,.fbx,SM_CircularGlow.fbx,94,66,1,1,CTF_UseSimpleAndComplex,False,71705
+/Game/LevelPrototyping/Interactable/Target/Assets/SM_TargetBaseMesh,StaticMesh,.fbx,SM_TargetBaseMesh.fbx,368,223,1,1,CTF_UseSimpleAndComplex,True,283425
+/Game/LevelPrototyping/Meshes/SM_ChamferCube,StaticMesh,.fbx,SM_ChamferCube.fbx,256,176,1,1,CTF_UseSimpleAndComplex,True,128849
+/Game/LevelPrototyping/Meshes/SM_Cube,StaticMesh,.fbx,../../../../../../Users/mitchell.wilson/Desktop/SM_Cube.fbx,12,24,1,1,CTF_UseSimpleAndComplex,True,18279
+/Game/LevelPrototyping/Meshes/SM_Cylinder,StaticMesh,.fbx,SM_Cylinder.fbx,252,207,1,1,CTF_UseSimpleAndComplex,True,138974
+/Game/LevelPrototyping/Meshes/SM_Plane,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,True,15581
+/Game/LevelPrototyping/Meshes/SM_QuarterCylinder,StaticMesh,.fbx,SM_QuarterCylinder.fbx,252,217,1,1,CTF_UseSimpleAndComplex,True,135087
+/Game/LevelPrototyping/Meshes/SM_QuarterCylinderOuter,StaticMesh,.fbx,../../../Templates/TemplateResources/High/LevelPrototyping/Content/Meshes/SM_QuarterCylinderOuter.fbx,252,187,1,1,CTF_UseSimpleAndComplex,True,79741
+/Game/LevelPrototyping/Meshes/SM_Ramp,StaticMesh,.fbx,../../../../../../Users/mitchell.wilson/Desktop/SM_Ramp.fbx,8,18,1,1,CTF_UseSimpleAndComplex,True,18690
+/Game/Maps/EPP/guantes/output,StaticMesh,.fbx,../../../../../../../../../../Volumes/Users/jaime/OneDrive/Escritorio/JaimeTesis/Lab_Riesgos_UPEC/Content/EPP/guantes/output.fbx,2004,1714,1,1,CTF_UseSimpleAndComplex,True,1590009
+/Game/Maps/_GENERATED/freddy/Barandal,StaticMesh,Sin fuente registrada,,450,322,1,1,CTF_UseSimpleAndComplex,False,26768
+/Game/Maps/_GENERATED/freddy/BarandalCuerva,StaticMesh,Sin fuente registrada,,25920,13715,1,1,CTF_UseSimpleAndComplex,False,743579
+/Game/Maps/_GENERATED/freddy/Boolean_03F2D355,StaticMesh,Sin fuente registrada,,1241,998,1,3,CTF_UseSimpleAndComplex,False,65268
+/Game/Maps/_GENERATED/freddy/Boolean_101DD4E1,StaticMesh,Sin fuente registrada,,136,166,1,2,CTF_UseSimpleAndComplex,False,21426
+/Game/Maps/_GENERATED/freddy/Boolean_246556AF,StaticMesh,Sin fuente registrada,,452,492,1,3,CTF_UseSimpleAndComplex,False,31085
+/Game/Maps/_GENERATED/freddy/Boolean_2908FFEB,StaticMesh,Sin fuente registrada,,1242,1000,1,3,CTF_UseSimpleAndComplex,False,70596
+/Game/Maps/_GENERATED/freddy/Boolean_4B3D30BD,StaticMesh,Sin fuente registrada,,436,476,1,3,CTF_UseSimpleAndComplex,False,30457
+/Game/Maps/_GENERATED/freddy/Boolean_4ED73FC3,StaticMesh,Sin fuente registrada,,44,64,1,2,CTF_UseSimpleAndComplex,False,16926
+/Game/Maps/_GENERATED/freddy/Boolean_4F67066F,StaticMesh,Sin fuente registrada,,754,821,1,2,CTF_UseSimpleAndComplex,False,40864
+/Game/Maps/_GENERATED/freddy/Boolean_63AD1AAB,StaticMesh,Sin fuente registrada,,464,512,1,2,CTF_UseSimpleAndComplex,False,30803
+/Game/Maps/_GENERATED/freddy/Boolean_65FFDA98,StaticMesh,Sin fuente registrada,,46,66,1,2,CTF_UseSimpleAndComplex,False,16874
+/Game/Maps/_GENERATED/freddy/Boolean_6B20BEEF,StaticMesh,Sin fuente registrada,,428,468,1,2,CTF_UseSimpleAndComplex,False,25641
+/Game/Maps/_GENERATED/freddy/Boolean_70E108A7,StaticMesh,Sin fuente registrada,,452,492,1,3,CTF_UseSimpleAndComplex,False,27328
+/Game/Maps/_GENERATED/freddy/Boolean_76607A95,StaticMesh,Sin fuente registrada,,40,60,1,2,CTF_UseSimpleAndComplex,False,16564
+/Game/Maps/_GENERATED/freddy/Boolean_8AFD39E4,StaticMesh,Sin fuente registrada,,591,510,1,4,CTF_UseSimpleAndComplex,False,39083
+/Game/Maps/_GENERATED/freddy/Boolean_8BAF09DF,StaticMesh,Sin fuente registrada,,36,52,1,2,CTF_UseSimpleAndComplex,False,16607
+/Game/Maps/_GENERATED/freddy/Boolean_935A2068,StaticMesh,Sin fuente registrada,,38,62,1,2,CTF_UseSimpleAndComplex,False,17227
+/Game/Maps/_GENERATED/freddy/Boolean_A087D3D9,StaticMesh,Sin fuente registrada,,366,420,1,2,CTF_UseSimpleAndComplex,False,30741
+/Game/Maps/_GENERATED/freddy/Boolean_C249A46B,StaticMesh,Sin fuente registrada,,56,72,1,1,CTF_UseSimpleAndComplex,False,16168
+/Game/Maps/_GENERATED/freddy/Boolean_C344DAA3,StaticMesh,Sin fuente registrada,,108,138,1,2,CTF_UseSimpleAndComplex,False,20549
+/Game/Maps/_GENERATED/freddy/Boolean_E72FE609,StaticMesh,Sin fuente registrada,,54,80,1,2,CTF_UseSimpleAndComplex,False,16742
+/Game/Maps/_GENERATED/freddy/Boolean_EBA9B5B7,StaticMesh,Sin fuente registrada,,44,72,1,3,CTF_UseSimpleAndComplex,False,19812
+/Game/Maps/_GENERATED/freddy/Box3_Submesh_E4974328,StaticMesh,Sin fuente registrada,,10,20,1,1,CTF_UseSimpleAndComplex,False,16426
+/Game/Maps/_GENERATED/freddy/Box9_Submesh_0102BC46,StaticMesh,Sin fuente registrada,,6,12,1,1,CTF_UseSimpleAndComplex,False,14111
+/Game/Maps/_GENERATED/freddy/Box_0230E91A,StaticMesh,Sin fuente registrada,,56,96,1,1,CTF_UseComplexAsSimple,False,16298
+/Game/Maps/_GENERATED/freddy/Box_178F9BF0,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14718
+/Game/Maps/_GENERATED/freddy/Box_1969B528,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15079
+/Game/Maps/_GENERATED/freddy/Box_2206A3F6,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14943
+/Game/Maps/_GENERATED/freddy/Box_46C97BDF,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14749
+/Game/Maps/_GENERATED/freddy/Box_46E7F2EC,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14979
+/Game/Maps/_GENERATED/freddy/Box_4AABBA11,StaticMesh,Sin fuente registrada,,36,72,1,1,CTF_UseSimpleAndComplex,False,15207
+/Game/Maps/_GENERATED/freddy/Box_4C3B45E2,StaticMesh,Sin fuente registrada,,28,50,1,1,CTF_UseSimpleAndComplex,False,18650
+/Game/Maps/_GENERATED/freddy/Box_4FEC2549,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14956
+/Game/Maps/_GENERATED/freddy/Box_66D309CD,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15147
+/Game/Maps/_GENERATED/freddy/Box_6C43AD05,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15050
+/Game/Maps/_GENERATED/freddy/Box_7631A792,StaticMesh,Sin fuente registrada,,20,40,1,1,CTF_UseSimpleAndComplex,False,14834
+/Game/Maps/_GENERATED/freddy/Box_7C9A3341,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15094
+/Game/Maps/_GENERATED/freddy/Box_7E1BC9E2,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14779
+/Game/Maps/_GENERATED/freddy/Box_8783E8EA,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14885
+/Game/Maps/_GENERATED/freddy/Box_88C0F5C6,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,17334
+/Game/Maps/_GENERATED/freddy/Box_8D0BD523,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,16189
+/Game/Maps/_GENERATED/freddy/Box_94798C08,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14589
+/Game/Maps/_GENERATED/freddy/Box_9E2670F0,StaticMesh,Sin fuente registrada,,92,147,1,1,CTF_UseSimpleAndComplex,False,18909
+/Game/Maps/_GENERATED/freddy/Box_A4A10353,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15016
+/Game/Maps/_GENERATED/freddy/Box_B07BA2BD,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14596
+/Game/Maps/_GENERATED/freddy/Box_B3778C13,StaticMesh,Sin fuente registrada,,44,72,1,2,CTF_UseSimpleAndComplex,False,19551
+/Game/Maps/_GENERATED/freddy/Box_B3A566AF,StaticMesh,Sin fuente registrada,,154,197,1,2,CTF_UseSimpleAndComplex,False,24271
+/Game/Maps/_GENERATED/freddy/Box_B3BA8249,StaticMesh,Sin fuente registrada,,34,58,1,2,CTF_UseSimpleAndComplex,False,15701
+/Game/Maps/_GENERATED/freddy/Box_BB0CB69A,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14784
+/Game/Maps/_GENERATED/freddy/Box_BE0B578A,StaticMesh,Sin fuente registrada,,68,109,1,1,CTF_UseSimpleAndComplex,False,24432
+/Game/Maps/_GENERATED/freddy/Box_D34E2943,StaticMesh,Sin fuente registrada,,44,76,1,1,CTF_UseSimpleAndComplex,False,15631
+/Game/Maps/_GENERATED/freddy/Box_D3B6137E,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14892
+/Game/Maps/_GENERATED/freddy/Box_EB8C97AA,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15051
+/Game/Maps/_GENERATED/freddy/Box_F394CC48,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14256
+/Game/Maps/_GENERATED/freddy/Box_F808FA2C,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,16465
+/Game/Maps/_GENERATED/freddy/Box_FEDEB481,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,14941
+/Game/Maps/_GENERATED/freddy/Box_Submesh_3CF256A3,StaticMesh,Sin fuente registrada,,44,64,1,2,CTF_UseSimpleAndComplex,False,16745
+/Game/Maps/_GENERATED/freddy/Box_Submesh_CB9ADF02,StaticMesh,Sin fuente registrada,,108,122,1,2,CTF_UseSimpleAndComplex,False,19729
+/Game/Maps/_GENERATED/freddy/CilindroMeta,StaticMesh,Sin fuente registrada,,128,132,1,1,CTF_UseSimpleAndComplex,False,17281
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh7_Submesh_2B8731FD,StaticMesh,Sin fuente registrada,,182,201,1,2,CTF_UseSimpleAndComplex,False,20395
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_12EF49E4,StaticMesh,Sin fuente registrada,,196,208,1,2,CTF_UseSimpleAndComplex,False,19329
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_3BEC731E,StaticMesh,Sin fuente registrada,,188,208,1,2,CTF_UseSimpleAndComplex,False,18842
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_44A92DB4,StaticMesh,Sin fuente registrada,,188,200,1,2,CTF_UseSimpleAndComplex,False,21404
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_A458929A,StaticMesh,Sin fuente registrada,,143,159,1,2,CTF_UseSimpleAndComplex,False,19917
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_ABC764EA,StaticMesh,Sin fuente registrada,,198,217,1,2,CTF_UseSimpleAndComplex,False,20528
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_AEFCBB5C,StaticMesh,Sin fuente registrada,,142,158,1,2,CTF_UseSimpleAndComplex,False,18077
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_BD0CDD18,StaticMesh,Sin fuente registrada,,196,208,1,2,CTF_UseSimpleAndComplex,False,19385
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_D121AA5D,StaticMesh,Sin fuente registrada,,188,200,1,2,CTF_UseSimpleAndComplex,False,21183
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_F04EE967,StaticMesh,Sin fuente registrada,,188,208,1,2,CTF_UseSimpleAndComplex,False,20974
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_F1628A35,StaticMesh,Sin fuente registrada,,143,159,1,2,CTF_UseSimpleAndComplex,False,18084
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput2_Submesh_FED7FE9B,StaticMesh,Sin fuente registrada,,142,158,1,2,CTF_UseSimpleAndComplex,False,19690
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput4_Submesh_677DADB9,StaticMesh,Sin fuente registrada,,33,43,1,1,CTF_UseSimpleAndComplex,False,15451
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput5_Submesh_804A1F64,StaticMesh,Sin fuente registrada,,188,200,1,1,CTF_UseSimpleAndComplex,False,20174
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_4DE94596,StaticMesh,Sin fuente registrada,,6531,3979,1,2,CTF_UseSimpleAndComplex,False,210780
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_505D7A4E,StaticMesh,Sin fuente registrada,,380,404,1,2,CTF_UseSimpleAndComplex,False,25125
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_7EE8D0DE,StaticMesh,Sin fuente registrada,,196,208,1,1,CTF_UseSimpleAndComplex,False,17976
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_8BE03F12,StaticMesh,Sin fuente registrada,,80,124,1,1,CTF_UseSimpleAndComplex,False,16551
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_981EEAB7,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15026
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_997F8612,StaticMesh,Sin fuente registrada,,286,321,1,2,CTF_UseSimpleAndComplex,False,20667
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_CAC2CF04,StaticMesh,Sin fuente registrada,,188,200,1,1,CTF_UseSimpleAndComplex,False,20119
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_CB12A95E,StaticMesh,Sin fuente registrada,,236,360,1,1,CTF_UseSimpleAndComplex,False,19053
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_DB2553C3,StaticMesh,Sin fuente registrada,,180,192,1,1,CTF_UseSimpleAndComplex,False,20413
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_EDAAE30E,StaticMesh,Sin fuente registrada,,212,240,1,1,CTF_UseSimpleAndComplex,False,19914
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_F4A1FCAF,StaticMesh,Sin fuente registrada,,116,136,1,1,CTF_UseSimpleAndComplex,False,19111
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_F7D24665,StaticMesh,Sin fuente registrada,,400,432,1,2,CTF_UseSimpleAndComplex,False,28487
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_FF776F09,StaticMesh,Sin fuente registrada,,2560,1432,1,1,CTF_UseSimpleAndComplex,False,74467
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_Submesh_1615A7FE,StaticMesh,Sin fuente registrada,,31,61,1,2,CTF_UseSimpleAndComplex,False,16704
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_Submesh_5FF940E8,StaticMesh,Sin fuente registrada,,32,62,1,2,CTF_UseSimpleAndComplex,False,16496
+/Game/Maps/_GENERATED/freddy/CubeGridToolOutput_Submesh_CAC360C5,StaticMesh,Sin fuente registrada,,95,107,1,2,CTF_UseSimpleAndComplex,False,17244
+/Game/Maps/_GENERATED/freddy/Extrude_CAAB4BF9,StaticMesh,Sin fuente registrada,,8,18,1,1,CTF_UseSimpleAndComplex,False,14734
+/Game/Maps/_GENERATED/freddy/M_O_C_fbx_Submesh_D3246E6D,StaticMesh,Sin fuente registrada,,49,73,1,2,CTF_UseSimpleAndComplex,False,16434
+/Game/Maps/_GENERATED/freddy/ParedInterio,StaticMesh,Sin fuente registrada,,38,56,1,1,CTF_UseSimpleAndComplex,False,32036
+/Game/Maps/_GENERATED/freddy/ParedLabAran,StaticMesh,Sin fuente registrada,,254,352,1,2,CTF_UseSimpleAndComplex,False,25692
+/Game/Maps/_GENERATED/freddy/Path_0EECCBAC,StaticMesh,Sin fuente registrada,,32,52,1,1,CTF_UseSimpleAndComplex,False,15337
+/Game/Maps/_GENERATED/freddy/Path_713AE897,StaticMesh,Sin fuente registrada,,24,42,1,1,CTF_UseSimpleAndComplex,False,14978
+/Game/Maps/_GENERATED/freddy/Path_9A3E6982,StaticMesh,Sin fuente registrada,,32,56,1,1,CTF_UseSimpleAndComplex,False,15739
+/Game/Maps/_GENERATED/freddy/Path_A5F9DB00,StaticMesh,Sin fuente registrada,,24,48,1,1,CTF_UseSimpleAndComplex,False,15093
+/Game/Maps/_GENERATED/freddy/Rectangle_0_335DED3F,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,15195
+/Game/Maps/_GENERATED/freddy/Rectangle_128EC753,StaticMesh,Sin fuente registrada,,236,252,1,2,CTF_UseSimpleAndComplex,False,20587
+/Game/Maps/_GENERATED/freddy/Rectangle_1_AF872E48,StaticMesh,Sin fuente registrada,,188,200,1,1,CTF_UseSimpleAndComplex,False,20202
+/Game/Maps/_GENERATED/freddy/Rectangle_21D1D531,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,13998
+/Game/Maps/_GENERATED/freddy/Rectangle_2_7DE09755,StaticMesh,Sin fuente registrada,,46,48,1,1,CTF_UseSimpleAndComplex,False,14877
+/Game/Maps/_GENERATED/freddy/Rectangle_9484BCC7,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,13876
+/Game/Maps/_GENERATED/freddy/Rectangle_ADA47847,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,16651
+/Game/Maps/_GENERATED/freddy/Rectangle_Submesh_A4AE1EFF,StaticMesh,Sin fuente registrada,,123,135,1,2,CTF_UseSimpleAndComplex,False,24107
+/Game/Maps/_GENERATED/freddy/Rectangle_Submesh_B2F836F1,StaticMesh,Sin fuente registrada,,142,152,1,2,CTF_UseSimpleAndComplex,False,19288
+/Game/Maps/_GENERATED/freddy/Stairs_6FF28B2F,StaticMesh,Sin fuente registrada,,152,182,1,1,CTF_UseSimpleAndComplex,False,20526
+/Game/Maps/_GENERATED/freddy/Stairs_EA980BED,StaticMesh,Sin fuente registrada,,124,164,1,1,CTF_UseSimpleAndComplex,False,20139
+/Game/Maps/_GENERATED/freddy/divisoresinterior,StaticMesh,Sin fuente registrada,,28,48,1,1,CTF_UseSimpleAndComplex,False,22106
+/Game/Maps/_GENERATED/freddy/textured_mesh_Submesh_F243423C,StaticMesh,Sin fuente registrada,,634,356,1,1,CTF_UseSimpleAndComplex,False,34696
+/Game/Maps/_GENERATED/jaime/Boolean_1BBCC57E,StaticMesh,Sin fuente registrada,,128,191,1,2,CTF_UseComplexAsSimple,False,19752
+/Game/Maps/_GENERATED/jaime/Boolean_3C2A3D0A,StaticMesh,Sin fuente registrada,,84,134,1,2,CTF_UseSimpleAndComplex,False,20047
+/Game/Maps/_GENERATED/jaime/Boolean_A5E094F3,StaticMesh,Sin fuente registrada,,72,112,1,2,CTF_UseSimpleAndComplex,False,17194
+/Game/Maps/_GENERATED/jaime/Box_504C03BC,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15234
+/Game/Maps/_GENERATED/jaime/Box_602F5F7B,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15313
+/Game/Maps/_GENERATED/jaime/Box_B29FEEF2,StaticMesh,Sin fuente registrada,,36,72,1,1,CTF_UseSimpleAndComplex,False,15740
+/Game/Maps/_GENERATED/jaime/Box_B69554AA,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15197
+/Game/Maps/_GENERATED/jaime/Box_C460CABF,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15375
+/Game/Maps/_GENERATED/jaime/Box_C4DDF696,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15356
+/Game/Maps/_GENERATED/jaime/Box_E25A26E1,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15313
+/Game/Maps/_GENERATED/jaime/Box_FE03FFF0,StaticMesh,Sin fuente registrada,,20,40,1,1,CTF_UseSimpleAndComplex,False,14907
+/Game/Maps/_GENERATED/jaime/Cylinder_156CD65E,StaticMesh,Sin fuente registrada,,64,68,1,1,CTF_UseSimpleAndComplex,False,16264
+/Game/Maps/_GENERATED/jaime/Cylinder_E521428A,StaticMesh,Sin fuente registrada,,64,68,1,1,CTF_UseSimpleAndComplex,False,16264
+/Game/Maps/_GENERATED/jaime/FlechaGuia,StaticMesh,Sin fuente registrada,,128,136,1,1,CTF_UseSimpleAndComplex,False,18080
+/Game/Maps/_GENERATED/jaime/LetreroBase,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14509
+/Game/Maps/_GENERATED/jaime/Rectangle_2C78D5DC,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14539
+/Game/Maps/_GENERATED/jaime/Rectangle_33BCDD0D,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14539
+/Game/Maps/_GENERATED/jaime/Rectangle_38C6ECD3,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14464
+/Game/Maps/_GENERATED/jaime/Rectangle_46ECA93D,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14644
+/Game/Maps/_GENERATED/jaime/Rectangle_4CFB51B8,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14539
+/Game/Maps/_GENERATED/jaime/Rectangle_705B0A57,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14539
+/Game/Maps/_GENERATED/jaime/Rectangle_7DDCE679,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14619
+/Game/Maps/_GENERATED/jaime/Rectangle_87F79AA1,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14544
+/Game/Maps/_GENERATED/jaime/Rectangle_B708A5E5,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14539
+/Game/Maps/_GENERATED/jaime/Rectangle_CE381448,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14609
+/Game/Maps/_GENERATED/jaime/Rectangle_D35AA360,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14539
+/Game/Maps/_GENERATED/jaime/Rectangle_FE1FE417,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,14539
+/Game/Maps/_GENERATED/jaime/divisorpuerta,StaticMesh,Sin fuente registrada,,12,24,1,1,CTF_UseSimpleAndComplex,False,15254
+/Game/RUChemistryCR/Meshes/SM_A4_01,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_A4_01.FBX,108,96,1,1,CTF_UseSimpleAndComplex,False,20721
+/Game/RUChemistryCR/Meshes/SM_A4_02,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_A4_02.FBX,159,196,1,1,CTF_UseSimpleAndComplex,False,25670
+/Game/RUChemistryCR/Meshes/SM_Accounts,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Accounts.FBX,9004,6506,1,1,CTF_UseSimpleAndComplex,False,263574
+/Game/RUChemistryCR/Meshes/SM_Basket_11,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_Basket_11.FBX,1148,698,1,1,CTF_UseSimpleAndComplex,False,59285
+/Game/RUChemistryCR/Meshes/SM_Basket_12,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_Basket_12.FBX,940,586,1,1,CTF_UseSimpleAndComplex,False,59283
+/Game/RUChemistryCR/Meshes/SM_Basket_3,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_Basket_3.FBX,956,627,1,1,CTF_UseSimpleAndComplex,False,49708
+/Game/RUChemistryCR/Meshes/SM_Battery,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Battery.FBX,4888,4198,1,1,CTF_UseSimpleAndComplex,False,151359
+/Game/RUChemistryCR/Meshes/SM_Blinds,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_Blinds.FBX,3676,4972,1,1,CTF_UseSimpleAndComplex,False,195071
+/Game/RUChemistryCR/Meshes/SM_Book,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Book.FBX,108,96,1,1,CTF_UseSimpleAndComplex,False,24178
+/Game/RUChemistryCR/Meshes/SM_Book_1,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Book_1.FBX,144,164,1,1,CTF_UseSimpleAndComplex,False,22817
+/Game/RUChemistryCR/Meshes/SM_Book_2,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Book_2.FBX,144,164,1,1,CTF_UseSimpleAndComplex,False,23121
+/Game/RUChemistryCR/Meshes/SM_Cabel,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Lamp_41.FBX,232,229,1,1,CTF_UseSimpleAndComplex,False,25750
+/Game/RUChemistryCR/Meshes/SM_Calculate,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Calculate.FBX,2570,2472,1,1,CTF_UseSimpleAndComplex,False,92471
+/Game/RUChemistryCR/Meshes/SM_Chair_01,StaticMesh,Sin fuente registrada,,2136,1684,1,1,CTF_UseSimpleAndComplex,False,106245
+/Game/RUChemistryCR/Meshes/SM_Chemistry_Table,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Chemistry_Table.FBX,1572,1422,1,1,CTF_UseSimpleAndComplex,False,96659
+/Game/RUChemistryCR/Meshes/SM_Chemistry_TableHandle,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Chemistry_TableHandle.FBX,190,183,1,1,CTF_UseSimpleAndComplex,False,25546
+/Game/RUChemistryCR/Meshes/SM_Chemistry_TableLamp,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Chemistry_TableLamp.FBX,3540,2582,1,1,CTF_UseSimpleAndComplex,False,181900
+/Game/RUChemistryCR/Meshes/SM_Clock,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_Clock.FBX,1016,840,1,1,CTF_UseSimpleAndComplex,False,60116
+/Game/RUChemistryCR/Meshes/SM_ClockGlass,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_ClockGlass.FBX,268,150,1,1,CTF_UseSimpleAndComplex,False,28251
+/Game/RUChemistryCR/Meshes/SM_ClockHourArrow,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_ClockHourArrow.FBX,12,24,1,1,CTF_UseSimpleAndComplex,False,16740
+/Game/RUChemistryCR/Meshes/SM_ClockMinuteArrow,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_ClockMinuteArrow.FBX,12,24,1,1,CTF_UseSimpleAndComplex,False,16778
+/Game/RUChemistryCR/Meshes/SM_ClockSecondArrow,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_ClockSecondArrow.FBX,12,24,1,1,CTF_UseSimpleAndComplex,False,16682
+/Game/RUChemistryCR/Meshes/SM_Copybook_1,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Copybook_1.FBX,1918,2260,1,1,CTF_UseSimpleAndComplex,False,72279
+/Game/RUChemistryCR/Meshes/SM_Copybook_3,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Copybook_3.FBX,1918,2260,1,1,CTF_UseSimpleAndComplex,False,73065
+/Game/RUChemistryCR/Meshes/SM_Copybooks,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Copybooks.FBX,21098,24860,1,1,CTF_UseSimpleAndComplex,False,460715
+/Game/RUChemistryCR/Meshes/SM_Cupboard,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Cupboard.FBX,84,168,1,1,CTF_UseSimpleAndComplex,False,21142
+/Game/RUChemistryCR/Meshes/SM_Cupboard02Large,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Cupboard02Large.FBX,428,680,1,1,CTF_UseSimpleAndComplex,False,38956
+/Game/RUChemistryCR/Meshes/SM_Cupboard02LargeDoor,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Cupboard02LargeDoor.FBX,408,500,1,1,CTF_UseSimpleAndComplex,False,37990
+/Game/RUChemistryCR/Meshes/SM_Cupboard02LargeDoorGlass,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Cupboard02LargeDoorGlass.FBX,12,24,1,1,CTF_UseSimpleAndComplex,False,19014
+/Game/RUChemistryCR/Meshes/SM_Cupboard02Small,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Cupboard02Small.FBX,428,688,1,1,CTF_UseSimpleAndComplex,False,41463
+/Game/RUChemistryCR/Meshes/SM_CupboardBig,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_CupboardBig.FBX,84,168,1,1,CTF_UseSimpleAndComplex,False,21587
+/Game/RUChemistryCR/Meshes/SM_Cupboard_Handle,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Cupboard_Handle.FBX,524,366,1,1,CTF_UseSimpleAndComplex,False,41022
+/Game/RUChemistryCR/Meshes/SM_Cupboard_LeftDoor,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Cupboard_LeftDoor.FBX,892,702,1,1,CTF_UseSimpleAndComplex,False,56735
+/Game/RUChemistryCR/Meshes/SM_Cupboard_RightDoor,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Cupboard_RightDoor.FBX,892,702,1,1,CTF_UseSimpleAndComplex,False,56210
+/Game/RUChemistryCR/Meshes/SM_DoorArk_Large,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_DoorArk_Large.FBX,70,140,1,1,CTF_UseSimpleAndComplex,False,20732
+/Game/RUChemistryCR/Meshes/SM_Door_01,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Door_01.FBX,2132,1841,1,1,CTF_UseSimpleAndComplex,False,115603
+/Game/RUChemistryCR/Meshes/SM_Door_02,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_Door_02.FBX,584,700,1,1,CTF_UseSimpleAndComplex,False,44444
+/Game/RUChemistryCR/Meshes/SM_Door_02_Glass,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Door_02_Glass.FBX,48,54,1,1,CTF_UseSimpleAndComplex,False,18601
+/Game/RUChemistryCR/Meshes/SM_Door_03,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_Door_03.FBX,492,396,1,1,CTF_UseSimpleAndComplex,False,38105
+/Game/RUChemistryCR/Meshes/SM_Door_Handle,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/DiningRoom/SM_Door_Handle.FBX,556,507,1,1,CTF_UseSimpleAndComplex,False,47329
+/Game/RUChemistryCR/Meshes/SM_Flask_1,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_1.FBX,524,397,1,1,CTF_UseSimpleAndComplex,False,44985
+/Game/RUChemistryCR/Meshes/SM_Flask_2,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_2.FBX,636,428,1,1,CTF_UseSimpleAndComplex,False,43171
+/Game/RUChemistryCR/Meshes/SM_Flask_3,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_3.FBX,796,514,1,1,CTF_UseSimpleAndComplex,False,49692
+/Game/RUChemistryCR/Meshes/SM_Flask_4,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_4.FBX,696,480,1,2,CTF_UseSimpleAndComplex,False,48997
+/Game/RUChemistryCR/Meshes/SM_Flask_5,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_5.FBX,736,464,1,1,CTF_UseSimpleAndComplex,False,48537
+/Game/RUChemistryCR/Meshes/SM_Flask_Bottle,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_Bottle.FBX,700,409,1,1,CTF_UseSimpleAndComplex,False,48306
+/Game/RUChemistryCR/Meshes/SM_Flask_Cup_01,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_Cup_01.FBX,368,644,1,1,CTF_UseSimpleAndComplex,False,29840
+/Game/RUChemistryCR/Meshes/SM_Flask_Cup_02,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_Cup_02.FBX,572,309,1,1,CTF_UseSimpleAndComplex,False,34177
+/Game/RUChemistryCR/Meshes/SM_Flask_Funnel,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_Funnel.FBX,256,242,1,1,CTF_UseSimpleAndComplex,False,25274
+/Game/RUChemistryCR/Meshes/SM_Flask_Plastic,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flask_Plastic.FBX,560,620,1,1,CTF_UseSimpleAndComplex,False,31475
+/Game/RUChemistryCR/Meshes/SM_Flowers_CubePot,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flowers_CubePot.FBX,124,112,1,1,CTF_UseSimpleAndComplex,False,23310
+/Game/RUChemistryCR/Meshes/SM_Flowers_CylindricalPot,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flowers_CylindricalPot.FBX,476,313,1,1,CTF_UseSimpleAndComplex,False,36681
+/Game/RUChemistryCR/Meshes/SM_Flowers_HighPot,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Flowers_HighPot.FBX,140,136,1,1,CTF_UseSimpleAndComplex,False,24675
+/Game/RUChemistryCR/Meshes/SM_Frame_04,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Frame_04.FBX,28,56,1,2,CTF_UseSimpleAndComplex,False,19589
+/Game/RUChemistryCR/Meshes/SM_Glasses,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Glasses.FBX,2712,2208,1,2,CTF_UseSimpleAndComplex,False,153957
+/Game/RUChemistryCR/Meshes/SM_Glasses_Open,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Glasses_Open.FBX,2712,2208,1,2,CTF_UseSimpleAndComplex,False,177443
+/Game/RUChemistryCR/Meshes/SM_Journal_Close,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Journal_Close.FBX,114,152,1,1,CTF_UseSimpleAndComplex,False,20027
+/Game/RUChemistryCR/Meshes/SM_Journal_Open,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Journal_Open.FBX,212,256,1,1,CTF_UseSimpleAndComplex,False,23516
+/Game/RUChemistryCR/Meshes/SM_Keyboard,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Keyboard.FBX,204,208,1,1,CTF_UseSimpleAndComplex,False,25244
+/Game/RUChemistryCR/Meshes/SM_Lamp_01,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Lamp_01.FBX,260,332,1,1,CTF_UseSimpleAndComplex,False,26648
+/Game/RUChemistryCR/Meshes/SM_Lamp_02,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Lamp_02.FBX,10,20,1,1,CTF_UseSimpleAndComplex,False,18052
+/Game/RUChemistryCR/Meshes/SM_Lamp_42,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Lamp_42.FBX,5336,4386,1,1,CTF_UseSimpleAndComplex,False,236353
+/Game/RUChemistryCR/Meshes/SM_LargeWindow,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_LargeWindow.FBX,296,420,1,2,CTF_UseSimpleAndComplex,False,30270
+/Game/RUChemistryCR/Meshes/SM_Loudspeaker_Left,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Loudspeaker_Left.FBX,452,378,1,1,CTF_UseSimpleAndComplex,False,36253
+/Game/RUChemistryCR/Meshes/SM_Loudspeakers_Right,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Loudspeakers_Right.FBX,316,270,1,1,CTF_UseSimpleAndComplex,False,30137
+/Game/RUChemistryCR/Meshes/SM_Mop_03,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Mop_03.FBX,972,1143,1,1,CTF_UseSimpleAndComplex,False,61137
+/Game/RUChemistryCR/Meshes/SM_Mouse,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Mouse.FBX,586,398,1,1,CTF_UseSimpleAndComplex,False,42857
+/Game/RUChemistryCR/Meshes/SM_PC,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_PC.FBX,614,585,1,2,CTF_UseSimpleAndComplex,False,52719
+/Game/RUChemistryCR/Meshes/SM_PCCase,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_PCCase.FBX,2144,1894,1,1,CTF_UseSimpleAndComplex,False,115464
+/Game/RUChemistryCR/Meshes/SM_Pen-cil_Set_02,StaticMesh,Sin fuente registrada,,1542,1399,1,1,CTF_UseSimpleAndComplex,False,91816
+/Game/RUChemistryCR/Meshes/SM_Plinth,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Plinth.FBX,36,50,1,1,CTF_UseSimpleAndComplex,False,18553
+/Game/RUChemistryCR/Meshes/SM_Plinth_04,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Plinth_04.FBX,56,78,1,1,CTF_UseSimpleAndComplex,False,19284
+/Game/RUChemistryCR/Meshes/SM_Printer,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Printer.FBX,2848,2972,1,1,CTF_UseSimpleAndComplex,False,133717
+/Game/RUChemistryCR/Meshes/SM_Printer_Part_1,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Printer_Part_1.FBX,340,350,1,1,CTF_UseSimpleAndComplex,False,30214
+/Game/RUChemistryCR/Meshes/SM_Printer_Part_1-2,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Printer_Part_1-2.FBX,412,285,1,1,CTF_UseSimpleAndComplex,False,34635
+/Game/RUChemistryCR/Meshes/SM_Printer_Part_2,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Printer_Part_2.FBX,276,258,1,1,CTF_UseSimpleAndComplex,False,29416
+/Game/RUChemistryCR/Meshes/SM_Printer_Part_3,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Printer_Part_3.FBX,476,352,1,1,CTF_UseSimpleAndComplex,False,39042
+/Game/RUChemistryCR/Meshes/SM_Printer_Part_4,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Printer_Part_4.FBX,34,44,1,1,CTF_UseSimpleAndComplex,False,18182
+/Game/RUChemistryCR/Meshes/SM_Printer_Part_4-2,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Printer_Part_4-2.FBX,10,20,1,1,CTF_UseSimpleAndComplex,False,16532
+/Game/RUChemistryCR/Meshes/SM_RotateBoardPart1,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_RotateBoardPart1.FBX,1802,1928,1,1,CTF_UseSimpleAndComplex,False,91160
+/Game/RUChemistryCR/Meshes/SM_RotateBoardPart2,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_RotateBoardPart2.FBX,68,112,1,1,CTF_UseSimpleAndComplex,False,20038
+/Game/RUChemistryCR/Meshes/SM_SchoolBoard,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_SchoolBoard.FBX,422,650,1,1,CTF_UseSimpleAndComplex,False,35115
+/Game/RUChemistryCR/Meshes/SM_Shovel,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Shovel.FBX,508,504,1,1,CTF_UseSimpleAndComplex,False,40805
+/Game/RUChemistryCR/Meshes/SM_SmallWindow,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_SmallWindow.FBX,180,262,1,2,CTF_UseSimpleAndComplex,False,28357
+/Game/RUChemistryCR/Meshes/SM_Socket01,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Socket01.FBX,270,226,1,1,CTF_UseSimpleAndComplex,False,30091
+/Game/RUChemistryCR/Meshes/SM_Stepler,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Stepler.FBX,837,890,1,1,CTF_UseSimpleAndComplex,False,47393
+/Game/RUChemistryCR/Meshes/SM_SwitcherBack,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_SwitcherBack.FBX,206,156,1,1,CTF_UseSimpleAndComplex,False,26828
+/Game/RUChemistryCR/Meshes/SM_SwitcherLarge,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_SwitcherLarge.FBX,160,90,1,1,CTF_UseSimpleAndComplex,False,23514
+/Game/RUChemistryCR/Meshes/SM_Tablet,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Tablichka.fbx,530,560,1,2,CTF_UseSimpleAndComplex,False,35990
+/Game/RUChemistryCR/Meshes/SM_TeacherTable,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_TeacherTable.FBX,132,240,1,1,CTF_UseSimpleAndComplex,False,24028
+/Game/RUChemistryCR/Meshes/SM_TeacherTableDoor,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_TeacherTableDoor.FBX,12,24,1,1,CTF_UseSimpleAndComplex,False,17700
+/Game/RUChemistryCR/Meshes/SM_WindowDoor,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_WindowDoor.FBX,841,814,1,1,CTF_UseSimpleAndComplex,False,62849
+/Game/RUChemistryCR/Meshes/SM_WindowDoor_Glass,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_WindowDoor_Glass.FBX,48,54,1,1,CTF_UseSimpleAndComplex,False,19101
+/Game/RUChemistryCR/Meshes/SM_Windowsill_Large,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Windowsill_Large.FBX,164,147,1,1,CTF_UseSimpleAndComplex,False,21733
+/Game/RUChemistryCR/Meshes/SM_Windowsill_Small,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/SM_Windowsill_Small.FBX,98,119,1,1,CTF_UseSimpleAndComplex,False,20976
+/Game/RUChemistryCR/Meshes/Walls/SM_Wall,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/Walls/SM_Wall.FBX,18,30,1,1,CTF_UseSimpleAndComplex,False,17992
+/Game/RUChemistryCR/Meshes/Walls/SM_WallWithDoor_Small,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/Walls/SM_WallWithDoor_Small.FBX,40,60,1,1,CTF_UseSimpleAndComplex,False,19468
+/Game/RUChemistryCR/Meshes/Walls/SM_Wall_2,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/Walls/SM_Wall_2.FBX,12,24,1,2,CTF_UseSimpleAndComplex,False,19062
+/Game/RUChemistryCR/Meshes/Walls/SM_WindowWallLarge,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/Walls/SM_WindowWallLarge.FBX,64,80,1,1,CTF_UseSimpleAndComplex,False,21666
+/Game/RUChemistryCR/Meshes/Walls/SM_WindowWallSmall,StaticMesh,.fbx,C:/Users/mrham/OneDrive/Изображения/Game/SchoolEnvironment/Meshes/Walls/SM_WindowWallSmall.FBX,64,80,1,1,CTF_UseSimpleAndComplex,False,21426
+/Game/Survival_Character/Demo/Characters/Mannequins/Meshes/SKM_Manny,SkeletalMesh,.fbx,../../../../depot/ArtSource/UE5/Characters/Mannequin/Manny/Rig/Manny_lod0.fbx,92178,48779,4,,,,34534933
+/Game/Survival_Character/Demo/Characters/Mannequins/Meshes/SKM_Manny_Simple,SkeletalMesh,.fbx,../../../../depot/ArtSource/UE5/Characters/Mannequin/Manny/Rig/Manny_lod1.fbx,92178,48705,3,,,,18527408
+/Game/Survival_Character/Demo/Characters/Mannequins/Meshes/SKM_Quinn,SkeletalMesh,.fbx,../../../../depot/ArtSource/UE5/Characters/Mannequin/Quinn/Rig/UE5_Mannequin_Quinn.fbx,87280,46039,4,,,,36495890
+/Game/Survival_Character/Demo/Characters/Mannequins/Meshes/SKM_Quinn_Simple,SkeletalMesh,.fbx,../../../../depot/ArtSource/UE5/Characters/Mannequin/Quinn/Rig/UE5_Mannequin_Quinn_LOD1.fbx,87280,46039,3,,,,19371621
+/Game/Survival_Character/Demo/LevelPrototyping/Meshes/FBX,StaticMesh,.fbx,../../../../../../Users/37360/Desktop/FBX.fbx,770,480,1,1,CTF_UseSimpleAndComplex,False,36516
+/Game/Survival_Character/Demo/LevelPrototyping/Meshes/Plane,StaticMesh,Sin fuente registrada,,2,4,1,1,CTF_UseSimpleAndComplex,False,15203
+/Game/Survival_Character/Demo/LevelPrototyping/Meshes/SM_ChamferCube,StaticMesh,Sin fuente registrada,,204,138,1,1,CTF_UseSimpleAndComplex,False,24856
+/Game/Survival_Character/Demo/LevelPrototyping/Meshes/SM_Cube,StaticMesh,.fbx,../../../../../../Users/mitchell.wilson/Desktop/SM_Cube.fbx,12,24,1,1,CTF_UseSimpleAndComplex,False,16828
+/Game/Survival_Character/Demo/LevelPrototyping/Meshes/SM_Cylinder,StaticMesh,.fbx,../../../../../../Users/mitchell.wilson/Desktop/SM_Cylinder.fbx,128,132,1,1,CTF_UseSimpleAndComplex,False,19983
+/Game/Survival_Character/Demo/LevelPrototyping/Meshes/SM_QuarterCylinder,StaticMesh,.fbx,../../../../../../Users/mitchell.wilson/Desktop/SM_QuarterCylinder.fbx,36,46,1,1,CTF_UseSimpleAndComplex,False,17570
+/Game/Survival_Character/Demo/LevelPrototyping/Meshes/SM_Ramp,StaticMesh,.fbx,../../../../../../Users/mitchell.wilson/Desktop/SM_Ramp.fbx,8,18,1,1,CTF_UseSimpleAndComplex,False,17060
+/Game/Survival_Character/Demo/Mesh/SM_Curtain,StaticMesh,.fbx,G:/1_Characters/1_Elf_1/6_LowPoly/UV/Curtain.fbx,168902,84957,1,1,CTF_UseSimpleAndComplex,False,7331219
+/Game/Survival_Character/Meshes/Modular_Parts/SK_Survival_Character_Backpack,SkeletalMesh,.fbx,G:/1_Characters/2_Survival_1/UE5/NEW/Backpack.fbx,22175,13967,1,,,,4032942
+/Game/Survival_Character/Meshes/Modular_Parts/SK_Survival_Character_Body,SkeletalMesh,.fbx,G:/1_Characters/2_Survival_1/UE5/NEW/Body_Full.fbx,49361,36956,1,,,,7814588
+/Game/Survival_Character/Meshes/Modular_Parts/SK_Survival_Character_Body_Parts,SkeletalMesh,.fbx,G:/1_Characters/2_Survival_1/UE5/NEW/Body_Parts.fbx,42397,33088,1,,,,7343590
+/Game/Survival_Character/Meshes/Modular_Parts/SK_Survival_Character_Gloves,SkeletalMesh,.fbx,G:/1_Characters/2_Survival_1/UE5/NEW/Gloves.fbx,2580,1653,1,,,,522794
+/Game/Survival_Character/Meshes/Modular_Parts/SK_Survival_Character_Jacket,SkeletalMesh,.fbx,G:/1_Characters/2_Survival_1/UE5/NEW/Jacket.fbx,10446,6350,1,,,,1658900
+/Game/Survival_Character/Meshes/Modular_Parts/SK_Survival_Character_Jeans,SkeletalMesh,.fbx,G:/1_Characters/2_Survival_1/UE5/NEW/Jeans.fbx,4058,2416,1,,,,741607
+/Game/Survival_Character/Meshes/Modular_Parts/SK_Survival_Character_Shoes,SkeletalMesh,.fbx,G:/1_Characters/2_Survival_1/UE5/NEW/Shoes.fbx,8004,5017,1,,,,1267103
+/Game/Survival_Character/Meshes/Modular_Parts/SM_Survival_Character_Bat,StaticMesh,.fbx,G:/1_Characters/1_Survival_1/UE5/Bat.fbx,946,535,1,1,CTF_UseSimpleAndComplex,False,50093
+/Game/Survival_Character/Meshes/SK_Survival_Character,SkeletalMesh,.fbx,G:/1_Characters/2_Survival_1/UE5/NEW/Survival_1_Complete.fbx,89660,62491,1,,,,13863271
+/Game/Weapons/GrenadeLauncher/Meshes/FirstPersonProjectileMesh,StaticMesh,Sin fuente registrada,,528,323,1,1,CTF_UseSimpleAndComplex,False,33630
+/Game/Weapons/GrenadeLauncher/Meshes/SKM_GrenadeLauncher,SkeletalMesh,Sin fuente registrada,,10317,8503,4,,,False,2698295
+/Game/Weapons/GrenadeLauncher/Meshes/SM_GrenadeLauncher,StaticMesh,Sin fuente registrada,,3213,3162,4,1,CTF_UseSimpleAndComplex,True,512976
+/Game/Weapons/Pistol/Meshes/SKM_Pistol,SkeletalMesh,.fbx,../../../../Build/ArtSource/UE5/Lyra/Weapons/Pistol/SK_Pistol.fbx,5590,4079,1,,,False,999935
+/Game/Weapons/Pistol/Meshes/SM_Pistol,StaticMesh,Sin fuente registrada,,3026,2444,1,1,CTF_UseSimpleAndComplex,True,183837
+/Game/Weapons/Rifle/Meshes/SKM_Rifle,SkeletalMesh,.fbx,../../../../../../Users/mitchell.wilson/Desktop/SK_Rifle_01.fbx,16033,11843,1,,,False,2584805
+/Game/Weapons/Rifle/Meshes/SM_Rifle,StaticMesh,Sin fuente registrada,,4857,4423,1,1,CTF_UseSimpleAndComplex,True,450116
+/Game/XRMannequins/Meshes/SKM_MannyXR_left,SkeletalMesh,.fbx,../../../../Chase.Cooper_tpm_artsource/depot/ArtSource/UE5/Characters/Mannequin/Manny/Rig/XR/MannyXR_left_lod0.fbx,5730,3239,3,,,False,1347148
+/Game/XRMannequins/Meshes/SKM_MannyXR_right,SkeletalMesh,.fbx,../../../../Chase.Cooper_tpm_artsource/depot/ArtSource/UE5/Characters/Mannequin/Manny/Rig/XR/MannyXR_right_lod0.fbx,5730,3239,3,,,False,1346055
+/Game/XRMannequins/Meshes/SKM_QuinnXR_left,SkeletalMesh,.fbx,../../../../Chase.Cooper_tpm_artsource/depot/ArtSource/UE5/Characters/Mannequin/Quinn/Rig/XR/QuinnXR_left_lod0.fbx,5616,3273,3,,,False,1416911
+/Game/XRMannequins/Meshes/SKM_QuinnXR_right,SkeletalMesh,.fbx,../../../../Chase.Cooper_tpm_artsource/depot/ArtSource/UE5/Characters/Mannequin/Quinn/Rig/XR/QuinnXR_right_lod0.fbx,5616,3273,3,,,False,1414827

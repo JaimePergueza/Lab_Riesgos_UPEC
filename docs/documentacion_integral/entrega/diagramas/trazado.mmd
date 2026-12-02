@@ -1,0 +1,15 @@
+flowchart TD
+    N0["Actualizar mirada desde la cámara"]
+    N1["Ejecutar trazado y obtener hit"]
+    N2{"Objetivo válido y fase autorizada"}
+    N3["Guardar Actor o componente"]
+    N4["Mostrar prompt y resaltado"]
+    N5["Entrada E o R ejecuta la rama"]
+    Nno["Limpiar objetivo y retirar prompt"]
+    N0 --> N1
+    N1 --> N2
+    N2 -->|Sí| N3
+    N3 --> N4
+    N4 --> N5
+    N2 -->|No| Nno
+    Nno -->|Reintentar| N0

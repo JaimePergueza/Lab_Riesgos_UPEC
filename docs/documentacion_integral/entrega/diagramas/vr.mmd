@@ -1,0 +1,14 @@
+flowchart TD
+    N0["WorldSubsystem crea runtime"]
+    N1{"Visor conectado habilitado y sin nohmd"}
+    N2["Configurar cámara y seguimiento"]
+    N3["Traducir mandos a acciones E R P"]
+    N4["Presentar UMG en panel del mundo"]
+    N5["Modal usa punteros<br/>Juego usa locomoción"]
+    Nno["Mantener recorrido de escritorio"]
+    N0 --> N1
+    N1 -->|Sí| N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N1 -->|No| Nno

@@ -1,0 +1,17 @@
+flowchart TD
+    N0["Mirar objeto y pulsar R"]
+    N1{"Se cumplen requisitos"}
+    N2["Guardar referencia de transporte"]
+    N3["Vincular al punto de sujeción"]
+    N4["Mirar destino válido y pulsar R"]
+    N5["Separar y colocar en destino"]
+    N6["Limpiar referencias y avanzar"]
+    Nno["Mostrar requisito pendiente"]
+    N0 --> N1
+    N1 -->|Sí| N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    N1 -->|No| Nno
+    Nno -->|Reintentar| N0

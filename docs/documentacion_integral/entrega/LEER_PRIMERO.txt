@@ -1,0 +1,13 @@
+DOCUMENTACION DEL SIMULADOR UPEC
+
+1. Manual_tecnico_UPEC.pdf: lectura y presentación, 71 páginas.
+2. Manual_tecnico_UPEC.docx: versión editable con índice actualizado.
+3. Catalogo_tecnico_UPEC.html: abrir en un navegador para consultar recursos, Blueprints y actores. Mantenerlo junto a las carpetas del paquete para visualizar los diagramas.
+4. inventarios: tablas CSV en UTF-8 con rutas y propiedades.
+5. diagramas: 23 imágenes y sus fuentes Mermaid editables.
+6. evidencia: datos que sustentan las fichas y el inventario.
+7. FUENTES_Y_ALCANCE.txt: método y límites de la documentación.
+
+Para estudiar primero: capítulos 1 y 4, los diagramas de actividades y el capítulo 30 de preguntas técnicas. El guion de exposición está en el capítulo 31.
+
+La modalidad evaluada fue no inmersiva con teclado y ratón y participaron 32 personas. La adaptación a visor se documenta como una capacidad técnica separada.

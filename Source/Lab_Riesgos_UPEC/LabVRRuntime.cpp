@@ -2,7 +2,6 @@
 #include "LabVRGameViewportClient.h"
 #include "Camera/CameraComponent.h"
 #include "Components/CapsuleComponent.h"
-#include "Components/AudioComponent.h"
 #include "Components/StaticMeshComponent.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "Components/WidgetComponent.h"
@@ -19,13 +18,11 @@
 #include "HeadMountedDisplayFunctionLibrary.h"
 #include "IXRTrackingSystem.h"
 #include "InputKeyEventArgs.h"
-#include "Kismet/GameplayStatics.h"
 #include "MotionControllerComponent.h"
 #include "Components/StereoLayerComponent.h"
 #include "Materials/MaterialInterface.h"
 #include "Misc/CommandLine.h"
 #include "Misc/Parse.h"
-#include "Sound/SoundBase.h"
 #include "UObject/ConstructorHelpers.h"
 #include "UObject/UnrealType.h"
 
@@ -108,16 +105,6 @@ ALabVRRuntime::ALabVRRuntime()
 	RightRay->SetupAttachment(RightAim);
 	static ConstructorHelpers::FObjectFinder<UStaticMesh> Cube(TEXT("/Engine/BasicShapes/Cube"));
 	static ConstructorHelpers::FObjectFinder<UMaterialInterface> RayMaterial(TEXT("/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"));
-	static ConstructorHelpers::FObjectFinder<USoundBase> ApagarEstufaSound(TEXT("/Game/FirstPerson/Textos/ApagarEstufa.ApagarEstufa"));
-	static ConstructorHelpers::FObjectFinder<USoundBase> LiquidoHirviendoWave(TEXT("/Game/FirstPerson/Textos/LiquidoHirviendo.LiquidoHirviendo"));
-	if (ApagarEstufaSound.Succeeded())
-	{
-		PackagedApagarEstufaSound = ApagarEstufaSound.Object;
-	}
-	if (LiquidoHirviendoWave.Succeeded())
-	{
-		PackagedLiquidoHirviendoSound = LiquidoHirviendoWave.Object;
-	}
 	for (UStaticMeshComponent* Ray : {LeftRay.Get(),RightRay.Get()})
 	{
 		Ray->SetStaticMesh(Cube.Object);
@@ -138,8 +125,6 @@ void ALabVRRuntime::BeginPlay()
 		InputProcessor = MakeShared<FLabVRInputProcessor>(this);
 		FSlateApplication::Get().RegisterInputPreProcessor(InputProcessor,0);
 	}
-	UE_LOG(LogLabVR, Display, TEXT("Packaged area-medios audio: apagar=%s, hervir=%s"),
-		*GetNameSafe(PackagedApagarEstufaSound), *GetNameSafe(PackagedLiquidoHirviendoSound));
 }
 
 void ALabVRRuntime::ActivateVR(APlayerController* PC)
@@ -205,7 +190,6 @@ void ALabVRRuntime::Tick(float DeltaSeconds)
 	Super::Tick(DeltaSeconds);
 	APlayerController* PC=GetWorld()->GetFirstPlayerController();
 	if (!PC || !PC->IsLocalController()) return;
-	UpdatePackagedAudioFallback(PC);
 	const bool bEnabled=!FParse::Param(FCommandLine::Get(),TEXT("nohmd")) && UHeadMountedDisplayFunctionLibrary::IsHeadMountedDisplayEnabled() && UHeadMountedDisplayFunctionLibrary::IsHeadMountedDisplayConnected();
 	if (!bEnabled)
 	{
@@ -258,72 +242,6 @@ void ALabVRRuntime::Tick(float DeltaSeconds)
 		InterfaceLayer->SetQuadSize(FVector2D(192,108));
 	}
 	bWasModal=bModal;
-}
-
-void ALabVRRuntime::UpdatePackagedAudioFallback(APlayerController* PC)
-{
-#if UE_BUILD_SHIPPING
-	APawn* Pawn = PC ? PC->GetPawn() : nullptr;
-	if (!Pawn)
-	{
-		return;
-	}
-	auto ReadBool = [Pawn](const TCHAR* Name)
-	{
-		if (FBoolProperty* Flag = FindFProperty<FBoolProperty>(Pawn->GetClass(), Name))
-		{
-			return Flag->GetPropertyValue_InContainer(Pawn);
-		}
-		return false;
-	};
-	if (AudioFallbackPawn.Get() != Pawn)
-	{
-		AudioFallbackPawn = Pawn;
-		bLastEstufaAreaMediosApagada = ReadBool(TEXT("bEstufaAreaMediosApagada"));
-		if (PackagedLiquidoLoop)
-		{
-			PackagedLiquidoLoop->Stop();
-			PackagedLiquidoLoop = nullptr;
-		}
-	}
-	const bool bEstufaAreaMediosApagada = ReadBool(TEXT("bEstufaAreaMediosApagada"));
-	const bool bLiquidoHirviendoActivo = ReadBool(TEXT("bLiquidoHirviendoActivo"));
-	const bool bAreaMediosIniciada = ReadBool(TEXT("bAreaMediosIniciada"));
-	if (bEstufaAreaMediosApagada && !bLastEstufaAreaMediosApagada && bAreaMediosIniciada)
-	{
-		if (PackagedApagarEstufaSound)
-		{
-			UGameplayStatics::PlaySound2D(this, PackagedApagarEstufaSound, 1.f);
-		}
-	}
-	const bool bShouldBoil = bAreaMediosIniciada && bLiquidoHirviendoActivo && !bEstufaAreaMediosApagada;
-	if (bShouldBoil && PackagedLiquidoHirviendoSound)
-	{
-		// The original Blueprint cue can be silent in Shipping; drive its source wave
-		// from the same scene state and keep a single, explicit audio component.
-		if (FObjectProperty* RefProperty = FindFProperty<FObjectProperty>(Pawn->GetClass(), TEXT("AudioLiquidoHirviendoRef")))
-		{
-			if (UAudioComponent* BlueprintAudio = Cast<UAudioComponent>(RefProperty->GetObjectPropertyValue_InContainer(Pawn)))
-			{
-				if (BlueprintAudio != PackagedLiquidoLoop && BlueprintAudio->IsPlaying()) BlueprintAudio->Stop();
-			}
-		}
-		if (!IsValid(PackagedLiquidoLoop))
-		{
-			PackagedLiquidoLoop = UGameplayStatics::SpawnSound2D(this, PackagedLiquidoHirviendoSound, 0.75f, 1.f, 0.f, nullptr, false, false);
-		}
-		else if (!PackagedLiquidoLoop->IsPlaying())
-		{
-			PackagedLiquidoLoop->Play();
-		}
-	}
-	else if (!bShouldBoil && PackagedLiquidoLoop)
-	{
-		PackagedLiquidoLoop->Stop();
-		PackagedLiquidoLoop = nullptr;
-	}
-	bLastEstufaAreaMediosApagada = bEstufaAreaMediosApagada;
-#endif
 }
 
 void ALabVRRuntime::UpdateTracking(float DeltaSeconds,APlayerController* PC)
@@ -452,11 +370,6 @@ void ALabVRRuntime::ReleaseActions()
 void ALabVRRuntime::EndPlay(const EEndPlayReason::Type Reason)
 {
 	ReleaseActions();
-	if (PackagedLiquidoLoop)
-	{
-		PackagedLiquidoLoop->Stop();
-		PackagedLiquidoLoop = nullptr;
-	}
 	if (InputProcessor.IsValid() && FSlateApplication::IsInitialized())
 		FSlateApplication::Get().UnregisterInputPreProcessor(InputProcessor);
 	InputProcessor.Reset();

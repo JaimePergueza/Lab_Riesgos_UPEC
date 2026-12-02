@@ -1,0 +1,16 @@
+flowchart TD
+    N0["EPP incompletos<br/>Acceso condicionado bloqueado"]
+    N1["Cinco EPP aceptados<br/>TieneEPPs verdadero"]
+    N2["Guantes térmicos y fuente apagada<br/>Matraz disponible"]
+    N3["Matraz colocado<br/>Incidente habilitado"]
+    N4["Dos letreros y tacho colocado<br/>Pinza disponible"]
+    N5["Tres depósitos de vidrio<br/>Toallas disponibles"]
+    N6["Tres hojas y papel depositado<br/>Traslado final habilitado"]
+    N7["Depósito final aceptado<br/>Fin del recorrido"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    N6 --> N7

@@ -1,0 +1,18 @@
+DOCUMENTACION TECNICA UPEC
+Fecha de referencia: 4 de noviembre de 2026, America/Guayaquil.
+Modalidad de evaluación declarada: teclado y ratón, no inmersiva, 32 participantes.
+
+FUENTES
+Descriptor .uproject, Config, Source, MIGRACION.md y documentación técnica del 3 de octubre de 2026. Consultas VibeUE del registro, 166 fichas de Blueprints y actores de Lab_Despues. Referencias Epic Games, Davis 1989 y Brooke 1996 citadas en el manual.
+
+METODO DE RECURSOS
+El registro identifica tipos y rutas. Las propiedades expuestas por el editor se consultaron para una parte de los recursos. El catálogo se completó leyendo exclusivamente pares FString de metadatos guardados en las cabeceras de .uasset/.umap, sin importar ni escribir recursos. AssetImportData se interpreta como JSON estructurado. El archivo validacion_metadatos.json contrasta las fuentes y métricas con propiedades del editor cuando ambas están disponibles. Se conserva la distinción entre propiedades guardadas y propiedades de la consulta del editor. La ausencia de una ruta de origen no acredita una extensión ni la autoría.
+
+COBERTURA
+El catálogo de recursos excluye paquetes de actores externos para no contarlos como modelos únicos. El registro completo se conserva. Las fichas de grafos excluyen copias BAK y Backups y consultan EventGraph y funciones identificadas; no equivalen a un volcado de todos los tipos de grafos especiales de materiales, Control Rig o animación. Los JSON conservan conexiones y valores expuestos.
+
+VALIDACION FUNCIONAL
+La documentación inspecciona código, grafos, propiedades y configuración. No ejecuta una nueva evaluación con participantes ni certifica todas las rutas en Play. La matriz del manual es una guía para verificar la versión de demostración. La carga del mapa mostró referencias ausentes de un NPC, detalladas en el manual. No se modificaron intencionadamente Blueprints, contenido o configuración del proyecto ni se guardó el mapa.
+
+RESULTADOS ACADEMICOS
+El enfoque principal es técnico. Los resultados cuantitativos de TAM/SUS permanecen en el informe de evaluación del autor y no se inventan en este manual.

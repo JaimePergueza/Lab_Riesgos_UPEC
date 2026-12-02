@@ -1,0 +1,17 @@
+flowchart TD
+    N0["Iniciar área y sonido de ebullición"]
+    N1["Tomar guantes y apagar fuente"]
+    N2{"Guantes y apagado confirmados"}
+    N3["Tomar matraz con R"]
+    N4["Transportar al autoclave"]
+    N5["Colocar con R y marcar checklist"]
+    N6["Dar paso al incidente"]
+    Nno["Mostrar condición pendiente"]
+    N0 --> N1
+    N1 --> N2
+    N2 -->|Sí| N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    N2 -->|No| Nno
+    Nno -->|Reintentar| N1

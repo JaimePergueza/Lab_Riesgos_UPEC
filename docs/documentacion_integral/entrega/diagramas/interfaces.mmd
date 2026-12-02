@@ -1,0 +1,14 @@
+flowchart TD
+    N0["Crear instancia del widget"]
+    N1["Añadir y conservar referencia"]
+    N2["Configurar foco cursor y entrada"]
+    N3["Mostrar texto voz y botón"]
+    N4["Usuario continúa o termina evento"]
+    N5["RemoveFromParent"]
+    N6["Restaurar control y retirar bloqueos"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6

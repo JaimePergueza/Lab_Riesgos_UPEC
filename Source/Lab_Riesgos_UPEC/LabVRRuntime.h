@@ -11,8 +11,6 @@ class UWidgetComponent;
 class UWidgetInteractionComponent;
 class UStaticMeshComponent;
 class UStereoLayerComponent;
-class USoundBase;
-class UAudioComponent;
 class ACharacter;
 struct FInputKeyEventArgs;
 class FLabVRInputProcessor;
@@ -36,7 +34,6 @@ private:
 	void ConfigurePawn(APlayerController* PC);
 	void UpdateTracking(float DeltaSeconds, APlayerController* PC);
 	void UpdateInterface(APlayerController* PC);
-	void UpdatePackagedAudioFallback(APlayerController* PC);
 	void SnapTurn(float Degrees);
 	void SetAction(int32 Index, bool bPressed);
 	void SendGameKey(FKey Key, bool bPressed);
@@ -53,11 +50,7 @@ private:
 	UPROPERTY() TObjectPtr<UStaticMeshComponent> LeftRay;
 	UPROPERTY() TObjectPtr<UStaticMeshComponent> RightRay;
 	UPROPERTY() TObjectPtr<UCameraComponent> ActiveCamera;
-	UPROPERTY() TObjectPtr<USoundBase> PackagedApagarEstufaSound;
-	UPROPERTY() TObjectPtr<USoundBase> PackagedLiquidoHirviendoSound;
-	UPROPERTY() TObjectPtr<UAudioComponent> PackagedLiquidoLoop;
 	TWeakObjectPtr<APawn> CurrentPawn;
-	TWeakObjectPtr<APawn> AudioFallbackPawn;
 	TSharedPtr<FLabVRInputProcessor> InputProcessor;
 	FVector2D MoveAxis = FVector2D::ZeroVector;
 	FVector TrackingOffset = FVector::ZeroVector;
@@ -69,7 +62,6 @@ private:
 	bool bTurnReady = true;
 	bool bModal = false;
 	bool bWasModal = false;
-	bool bLastEstufaAreaMediosApagada = false;
 	bool bActions[4] = {false,false,false,false};
 	bool bGameKeys[4] = {false,false,false,false};
 	bool bPointerKeys[2] = {false,false};

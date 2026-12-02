@@ -1,0 +1,13 @@
+flowchart TD
+    N0["Inicializar referencia de destino"]
+    N1["Actualizar desplazamiento en Tick"]
+    N2{"Llegó al punto actual"}
+    N3["Alternar PuntoA y PuntoB"]
+    N4["Continuar actualización"]
+    Nno["Continuar hacia destino"]
+    N0 --> N1
+    N1 --> N2
+    N2 -->|Sí| N3
+    N3 --> N4
+    N2 -->|No| Nno
+    Nno -->|Reintentar| N1

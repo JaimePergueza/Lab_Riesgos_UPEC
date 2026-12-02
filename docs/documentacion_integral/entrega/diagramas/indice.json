@@ -1,0 +1,163 @@
+{
+  "recorrido": {
+    "title": "Recorrido completo",
+    "size": [
+      1420,
+      2208
+    ]
+  },
+  "arquitectura": {
+    "title": "Responsabilidades del sistema",
+    "size": [
+      1800,
+      1350
+    ]
+  },
+  "estados": {
+    "title": "Progresión mediante condiciones",
+    "size": [
+      1420,
+      1629
+    ]
+  },
+  "produccion": {
+    "title": "Flujo de elaboración y mantenimiento",
+    "size": [
+      1420,
+      1629
+    ]
+  },
+  "trazado": {
+    "title": "Detección contextual",
+    "size": [
+      1840,
+      1243
+    ]
+  },
+  "transporte": {
+    "title": "Tomar transportar y colocar",
+    "size": [
+      1840,
+      1436
+    ]
+  },
+  "menu": {
+    "title": "Inicio y transición de mapa",
+    "size": [
+      1420,
+      1436
+    ]
+  },
+  "bienvenida": {
+    "title": "Bienvenida y guías",
+    "size": [
+      1420,
+      1436
+    ]
+  },
+  "epp": {
+    "title": "Equipamiento personal",
+    "size": [
+      1840,
+      1243
+    ]
+  },
+  "puertas": {
+    "title": "Acceso y movimiento de puertas",
+    "size": [
+      1840,
+      1629
+    ]
+  },
+  "termico": {
+    "title": "Control del riesgo térmico",
+    "size": [
+      1840,
+      1436
+    ]
+  },
+  "video": {
+    "title": "Reproducción y salida del incidente",
+    "size": [
+      1420,
+      1436
+    ]
+  },
+  "letreros": {
+    "title": "Delimitación con dos letreros",
+    "size": [
+      1840,
+      1243
+    ]
+  },
+  "preparacion": {
+    "title": "Preparar recipiente y herramienta",
+    "size": [
+      1420,
+      1436
+    ]
+  },
+  "vidrio": {
+    "title": "Recoger y depositar cada fragmento",
+    "size": [
+      1840,
+      1436
+    ]
+  },
+  "absorcion": {
+    "title": "Absorción y recogida del papel",
+    "size": [
+      1840,
+      1436
+    ]
+  },
+  "residuos": {
+    "title": "Disposición y fin del recorrido",
+    "size": [
+      1840,
+      1243
+    ]
+  },
+  "interfaces": {
+    "title": "Ciclo de una interfaz modal",
+    "size": [
+      1420,
+      1436
+    ]
+  },
+  "pausa": {
+    "title": "Pausa ajustes y regreso",
+    "size": [
+      1420,
+      1436
+    ]
+  },
+  "materiales": {
+    "title": "De origen a superficie visible",
+    "size": [
+      1420,
+      1436
+    ]
+  },
+  "vr": {
+    "title": "Adaptación opcional a visor",
+    "size": [
+      1840,
+      1243
+    ]
+  },
+  "empaquetado": {
+    "title": "De proyecto a distribución",
+    "size": [
+      1420,
+      1629
+    ]
+  },
+  "npc": {
+    "title": "Patrulla ambiental entre puntos",
+    "size": [
+      1840,
+      1050
+    ]
+  }
+}

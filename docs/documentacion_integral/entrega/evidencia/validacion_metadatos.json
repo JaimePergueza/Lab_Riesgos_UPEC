@@ -1,0 +1,3037 @@
+[
+  {
+    "path": "/Game/Maps/_GENERATED/freddy/CilindroMeta",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/ApagarEstufa",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/LiquidoHirviendo",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/LetreroPeligro/StaticMeshes/LetreroPeligro",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/LetreroPeligro/StaticMeshes/LetreroPeligro",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Free_UI/WAV/Abstract2",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/MovimientoJuego",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/MovimientoJuego",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/Letras_de_titulo_Menu_Principal1_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/Letras_de_titulo_Menu_Principal1_1",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/BotonSalir",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/BotonSalir",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/BotonInicio",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/BotonInicio",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Menus/VideoOpc2/Simulador_de_Seguridad",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_080",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_080",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_078",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_078",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_021",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_021",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_020",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_020",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_004",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_004",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_001",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/MatrasRotaaglb/StaticMeshes/Mesh1_001",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/ManchaDeLiquido/StaticMeshes/ManchaDeLiquido",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/ManchaDeLiquido/StaticMeshes/ManchaDeLiquido",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Sonido_Pasos",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Menus/EscenaLimpieza/SonidoVasoRoto",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/CuadroTextoRojo",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/CuadroTextoRojo",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Audios/VidrioTacho",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Audios/RecogerPapel",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Audios/ErrorDeTacho",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Audios/EfectoTomarCosas",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Audios/ColocarPapel",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Audios/BotarBasura",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Audios/SonidoPuertaArmario",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Maps/_GENERATED/jaime/FlechaGuia",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Normals/T_Water_LF_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Normals/T_Water_LF_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Patterns/T_Patterns_Mask_20",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Patterns/T_Patterns_Mask_20",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Gorro/gorro",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Gorro/gorro",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/BataLab",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/BataLab",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/FirstPerson/Menus/Comenzar_btn",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Menus/Comenzar_btn",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/FlechaBlanca",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/FlechaBlanca",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/MiniBurbujaAutoclave",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/MiniBurbujaAutoclave",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/MiniBurbujaEstufa",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/MiniBurbujaEstufa",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobertCocineta",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobertMedios",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobertMedios",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/txx_derecho",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/txx_derecho",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Free_UI/WAV/Abstract1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Free_UI/WAV/Coffee1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/BurbujaCheck",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/BurbujaCheck",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Robert_FindeSimulador",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobertFin",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobertFin",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Txt_Izqui",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Txt_Izqui",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Menus/RobertIngresoLab",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Robert_Felicidades",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Robert_Felicidades",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Robert_FinTacho",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Robert_FinTacho",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobertFinIncidente",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RoberAccidente",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RoberAccidente",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobertIncidente",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/Robert_CuartoDesechos",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobetCuantoDesechos",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobetCuantoDesechos",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/CuadroDeTextoSimple",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/CuadroDeTextoSimple",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Free_UI/WAV/Retro8",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/UI/Pause/T_PauseButton_Exit",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/UI/Pause/T_PauseButton_Exit",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/UI/Pause/T_PauseButton_Play",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/UI/Pause/T_PauseButton_Play",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/UI/Pause/T_PauseButton_Settings",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/UI/Pause/T_PauseButton_Settings",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/UI/Pause/T_PausePanel_Mockup01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/UI/Pause/T_PausePanel_Mockup01",
+    "field": "dimensions",
+    "match": true,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Fall_Loop",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Jump",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Land",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/MM_Idle",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Bwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Fwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Left",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jog/MF_Unarmed_Jog_Right",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Bwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Left",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Right",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PapelArrugado/Textures/PapelArrugado_texture_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PapelArrugado/Textures/PapelArrugado_texture_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/hojaderollo/Textures/hojaderollo_texture_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/hojaderollo/Textures/hojaderollo_texture_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/LetreroPeligro/StaticMeshes/StickerLetrero",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/LetreroPeligro/StaticMeshes/StickerLetrero",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/Etiqueta_de_Basurero_Negro",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/Etiqueta_de_Basurero_Negro",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Textures/Meshy_AI_Genera_un_cesto_para__0516031434_texture_texture_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Textures/Meshy_AI_Genera_un_cesto_para__0516031434_texture_texture_1",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Textures/Meshy_AI_Genera_un_cesto_para__0516031434_texture_texture_2",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Textures/Meshy_AI_Genera_un_cesto_para__0516031434_texture_texture_2",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Textures/Meshy_AI_Genera_un_cesto_para__0516031434_texture_texture_3",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Textures/Meshy_AI_Genera_un_cesto_para__0516031434_texture_texture_3",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/Etiqueta_de_Basurero_Amarillo",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/Etiqueta_de_Basurero_Amarillo",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/Etiqueta_de_Basurero_Rojo",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/Etiqueta_de_Basurero_Rojo",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Textures/Meshy_AI_Genera_un_cesto_para__0516031434_texture_texture_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Textures/Meshy_AI_Genera_un_cesto_para__0516031434_texture_texture_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/logo_upec",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/FOTOS/logo_upec",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Menus/RobertIncidente",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/FirstPerson/Menus/RobertIncidente",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/FirstPerson/Textos/RobertIncidenteInicio",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Skin/T_Skin_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Skin/T_Skin_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Skin/T_Skin_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Skin/T_Skin_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Skin/T_Skin_OcclusionRoughnessMetallic",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Skin/T_Skin_OcclusionRoughnessMetallic",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jacket/T_Jacket_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jacket/T_Jacket_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jacket/T_Jacket_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jacket/T_Jacket_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jacket/T_Jacket_OcclusionRoughnessMetallic",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jacket/T_Jacket_OcclusionRoughnessMetallic",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/AccesoriosLab/PlasticWhite",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Default/T_Default_A",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Default/T_Default_A",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Default/T_Default_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Default/T_Default_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Mascarilla/tripo_model_basecolor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Mascarilla/tripo_model_basecolor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Mascarilla/mascarilla",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Mascarilla/mascarilla",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Glasses_02_A",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Glasses_02_A",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Glasses_02_AORM",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Glasses_02_AORM",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Glasses_02_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Glasses_02_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Alpha",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Alpha",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Height",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Height",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_ID",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_ID",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Roots",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Roots",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Haircap/T_Haircap_Alpha3",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Haircap/T_Haircap_Alpha3",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Haircap/T_Haircap_Height",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Haircap/T_Haircap_Height",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Haircap/T_Haircap_ID",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Haircap/T_Haircap_ID",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Textures/CajaGuantes_texture_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Textures/CajaGuantes_texture_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Textures/CajaGuantes_texture_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Textures/CajaGuantes_texture_1",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Textures/CajaGuantes_texture_2",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Textures/CajaGuantes_texture_2",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Textures/CajaGuantes_texture_3",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Textures/CajaGuantes_texture_3",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Textures/PinzaRecoger_texture_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Textures/PinzaRecoger_texture_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Textures/PinzaRecoger_texture_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Textures/PinzaRecoger_texture_1",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Textures/PinzaRecoger_texture_2",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Textures/PinzaRecoger_texture_2",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Textures/PinzaRecoger_texture_3",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Textures/PinzaRecoger_texture_3",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Textures/TachoCortopun_texture_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Textures/TachoCortopun_texture_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Textures/TachoCortopun_texture_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Textures/TachoCortopun_texture_1",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Textures/TachoCortopun_texture_2",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Textures/TachoCortopun_texture_2",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Textures/TachoCortopun_texture_3",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Textures/TachoCortopun_texture_3",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Textures/Image_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Textures/Image_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Textures/Image_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Textures/Image_1",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Textures/Image_3",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Textures/Image_3",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Textures/normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Textures/normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Doors_A",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Doors_A",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Doors_AORM",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Doors_AORM",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Doors_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Doors_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Door_Handle",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Door_Handle",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Textures/AutoclavePequeño_texture_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Textures/AutoclavePequeño_texture_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Textures/AutoclavePequeño_texture_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Textures/AutoclavePequeño_texture_1",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Textures/AutoclavePequeño_texture_2",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Textures/AutoclavePequeño_texture_2",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Textures/AutoclavePequeño_texture_3",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Textures/AutoclavePequeño_texture_3",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Textures/Image_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Textures/Image_0",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Textures/Image_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Textures/Image_1",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Textures/Image_3",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Textures/Image_3",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Textures/normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Textures/normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard_A",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard_A",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard_AORM",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard_AORM",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02_A",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02_A",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02_AORM",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02_AORM",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorLoops_A",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorLoops_A",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorLoops_AORM",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorLoops_AORM",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorLoops_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorLoops_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorGlass_A",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorGlass_A",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorGlass_AORM",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorGlass_AORM",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorGlass_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_Cupboard02LargeDoorGlass_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_CupboardBig_A",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_CupboardBig_A",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_CupboardBig_AORM",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_CupboardBig_AORM",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_CupboardBig_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Substance_T/T_CupboardBig_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Default/T_Default_AORME",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Textures/Default/T_Default_AORME",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/BackPack/T_Backpack_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/BackPack/T_Backpack_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/BackPack/T_Backpack_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/BackPack/T_Backpack_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/BackPack/T_Backpack_OcclusionRoughnessMetallic",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/BackPack/T_Backpack_OcclusionRoughnessMetallic",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_Eye_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_Eye_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_Eye_BaseColor_2",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_Eye_BaseColor_2",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_Eye_Height",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_Eye_Height",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_Eye_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_Eye_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_EyeMidPlaneDisplacement",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_EyeMidPlaneDisplacement",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_TilingNoise_001",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye/T_TilingNoise_001",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_Alpha",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_Alpha",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_AO",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_AO",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_Depth",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_Depth",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_Roghness",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Brow/T_Eyebrow_Roghness",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_Alpha",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_Alpha",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_AO",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_AO",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_Specular",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Eye_Lash/T_Eyelash_Specular",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Gloves/T_Gloves_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Gloves/T_Gloves_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Gloves/T_Gloves_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Gloves/T_Gloves_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Gloves/T_Gloves_OcclusionRoughnessMetallic",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Gloves/T_Gloves_OcclusionRoughnessMetallic",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Door_03",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Door_03",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard02Large",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard02Large",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard02Small",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard02Small",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard_LeftDoor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard_LeftDoor",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard_RightDoor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard_RightDoor",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard02LargeDoor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard02LargeDoor",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard02LargeDoorGlass",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Cupboard02LargeDoorGlass",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_CupboardBig",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_CupboardBig",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Glasses_Open",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/RUChemistryCR/Meshes/SM_Glasses_Open",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Diffuse",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Diffuse",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Direction",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Hair/Hairstyle/T_Hair_Direction",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jeans/T_Jeans_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jeans/T_Jeans_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jeans/T_Jeans_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jeans/T_Jeans_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jeans/T_Jeans_OcclusionRoughnessMetallic",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Jeans/T_Jeans_OcclusionRoughnessMetallic",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Shoes/T_Shoes_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Shoes/T_Shoes_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Shoes/T_Shoes_Normal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Shoes/T_Shoes_Normal",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Shoes/T_Shoes_OcclusionRoughnessMetallic",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Survival_Character/Textures/Shoes/T_Shoes_OcclusionRoughnessMetallic",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Lab/Textures/T_Glassware_BC",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Lab/Textures/T_Glassware_BC",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Lab/Textures/T_Glassware_M",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Lab/Textures/T_Glassware_M",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Lab/Textures/T_Glassware_N",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Lab/Textures/T_Glassware_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Lab/Textures/T_Glassware_ORM",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Lab/Textures/T_Glassware_ORM",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Lab/Meshes/SM_ErlenmeyerFlask",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Lab/Meshes/SM_ErlenmeyerFlask",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/hojaderollo/Materials/hojaderollo_material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/Materials/Material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/StaticMeshes/toallas",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/toallas/StaticMeshes/toallas",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Materials/Meshy_AI_Genera_un_cesto_para__0516031434_texture_material_2",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Materials/Meshy_AI_Genera_un_cesto_para__0516031434_texture_material_1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/Materials/Meshy_AI_Genera_un_cesto_para__0516031434_texture_material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/StaticMeshes/Meshy_AI_Genera_un_cesto_para__0516031434_texture",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Importados/Meshy_AI_Genera_un_cesto_para__0516031434_texture/StaticMeshes/Meshy_AI_Genera_un_cesto_para__0516031434_texture",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/Materials/CajaGuantes_material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/StaticMeshes/CajaGuantes",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/InstrumentosLab/CajaGuantes/StaticMeshes/CajaGuantes",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PapelArrugado/Materials/PapelArrugado_material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PapelArrugado/StaticMeshes/PapelArrugado",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PapelArrugado/StaticMeshes/PapelArrugado",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/Materials/PinzaRecoger_material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/StaticMeshes/PinzaRecoger",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/PinzaRecoger/StaticMeshes/PinzaRecoger",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/Materials/TachoCortopun_material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/StaticMeshes/TachoCortopun",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/EscenaLimpieza/EstacionDerrames/TachoCortopun/StaticMeshes/TachoCortopun",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/Materials/AutoclavePequeño_material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/StaticMeshes/AutoclavePequeño",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Autoclave/AutoclavePequeño/StaticMeshes/AutoclavePequeño",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/Cocina/kitchen_scale_3d_model/Materials/Aluminiummetal",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Cocina/kitchen_scale_3d_model/Materials/Buttons",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Cocina/kitchen_scale_3d_model/Materials/Display",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Cocina/kitchen_scale_3d_model/Materials/Rubber",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Cocina/kitchen_scale_3d_model/Materials/Text__0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Cocina/kitchen_scale_3d_model/StaticMeshes/kitchen_scale_3d_model",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Cocina/kitchen_scale_3d_model/StaticMeshes/kitchen_scale_3d_model",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/Materials/Material_0",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/StaticMeshes/GuantesTermicos",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Fab/Guantes/GuantesTermicos/StaticMeshes/GuantesTermicos",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/Survival_Character/Meshes/SK_Survival_Character",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Diseño_sin_título",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Diseño_sin_título",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Right_01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Left_01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_03",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_02",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Front_01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Death/MM_Death_Back_01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Reload",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Fire",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_Equip",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/MM_Pistol_DryFire",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/MF_Pistol_Idle_ADS",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS_AO_CU",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS_AO_CD",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS1",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Right",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Left",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Fwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Jog/MF_Pistol_Jog_Bwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_Start",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_RecoveryAdditive",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Jump/MM_Pistol_Jump_Fall_Loop",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Right",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Left",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Fwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Pistol/Walk/MF_Pistol_Walk_Bwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/MM_Rifle_Reload",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/MM_Rifle_Fire",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/MM_Rifle_Equip",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/MM_Rifle_DryFire",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/MF_Rifle_Idle_ADS",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/AIM/MM_Rifle_Idle_ADS_AO_CU",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/AIM/MM_Rifle_Idle_ADS_AO_CD",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/AIM/MM_Rifle_Idle_ADS_AO_CC",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/HitReact/MM_HitReact_Front_Med_02",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/HitReact/MM_HitReact_Front_Med_01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/HitReact/MM_HitReact_Front_Lgt_04",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/HitReact/MM_HitReact_Front_Lgt_03",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/HitReact/MM_HitReact_Front_Lgt_02",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/HitReact/MM_HitReact_Front_Lgt_01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/HitReact/MM_HitReact_Front_Hvy_01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/HitReact/MM_HitReact_Back_Med_01",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jog/MF_Rifle_Jog_Right",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jog/MF_Rifle_Jog_Left",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jog/MF_Rifle_Jog_Fwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jog/MF_Rifle_Jog_Bwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Start_Loop",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Start",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_RecoveryAdditive",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Fall_Loop",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Fall_Land",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Jump/MM_Rifle_Jump_Apex",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Walk/MF_Rifle_Walk_Right",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Walk/MF_Rifle_Walk_Left",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Walk/MF_Rifle_Walk_Fwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Rifle/Walk/MF_Rifle_Walk_Bwd",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Anims/Unarmed/Jump/MM_Dash",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Manny/T_Manny_02_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Manny/T_Manny_02_MRA",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Manny/T_Manny_02_D",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Manny/T_Manny_02_BN",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Manny/T_Manny_02_BN",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Manny/T_Manny_01_MRA",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Manny/T_Manny_01_D",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Manny/T_Manny_01_BN",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Quinn/T_Quinn_02_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Quinn/T_Quinn_02_MRA",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Quinn/T_Quinn_02_D",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Quinn/T_Quinn_01_N",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Quinn/T_Quinn_01_MRA",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Quinn/T_Quinn_01_D",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Shared/T_UE_Logo_M",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/Characters/Mannequins/Textures/Shared/T_UE_Logo_M",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/EPP/SM_EPPsCompleto",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/EPP/guantes/tripo_node_b885071e-e29d-40b9-943a-8ffb1cf64da5_Normal_Bake",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/EPP/guantes/tripo_node_b885071e-e29d-40b9-943a-8ffb1cf64da5_Normal_Bake",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/EPP/guantes/tripo_node_b885071e-e29d-40b9-943a-8ffb1cf64da5_BaseColor",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/EPP/guantes/tripo_node_b885071e-e29d-40b9-943a-8ffb1cf64da5_BaseColor",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/EPP/guantes/tripo_model_roughness",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/EPP/guantes/tripo_model_roughness",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/EPP/guantes/tripo_model_metallic",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/EPP/guantes/tripo_model_metallic",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/EPP/guantes/textured_mesh_metallic_jpg-textured_mesh_roughness",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/EPP/guantes/textured_mesh_metallic_jpg-textured_mesh_roughness",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/EPP/guantes/textured_mesh",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/EPP/guantes/textured_mesh",
+    "field": "dimensions",
+    "match": false,
+    "comparacion": "dimension_guardada_vs_recurso_disponible_en_sesion",
+    "equivalencia_no_garantizada": true
+  },
+  {
+    "path": "/Game/EPP/guantes/output",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/EPP/guantes/output",
+    "field": "triangles",
+    "match": false,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  },
+  {
+    "path": "/Game/EPP/guantes/guantederecho",
+    "field": "source_basename",
+    "match": true,
+    "comparacion": "nombre_fuente_de_importacion"
+  },
+  {
+    "path": "/Game/EPP/guantes/guantederecho",
+    "field": "triangles",
+    "match": true,
+    "comparacion": "triangulos_guardados_vs_render_lod0"
+  }
+]

@@ -1,0 +1,15 @@
+flowchart TD
+    N0["Tomar tacho del incidente"]
+    N1["Llegar al cuarto de desechos"]
+    N2["Leer tapas y seleccionar con R"]
+    N3{"Contenedor aceptado por la lógica"}
+    N4["Retirar objeto y limpiar transporte"]
+    N5["Presentar finalización"]
+    Nno["Rechazo de selección<br/>Conservar transporte"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 -->|Sí| N4
+    N4 --> N5
+    N3 -->|No| Nno
+    Nno -->|Reintentar| N2

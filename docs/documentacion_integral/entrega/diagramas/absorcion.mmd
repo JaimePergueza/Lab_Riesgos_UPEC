@@ -1,0 +1,17 @@
+flowchart TD
+    N0["Tomar toallas después del vidrio"]
+    N1["Aplicar una hoja con R"]
+    N2{"Tres hojas aplicadas"}
+    N3["Cubrir mancha y retirar líquido"]
+    N4["Recoger papel utilizado con R"]
+    N5["Depositar en recipiente previsto"]
+    N6["Marcar área limpiada"]
+    Nno["Aplicar siguiente hoja"]
+    N0 --> N1
+    N1 --> N2
+    N2 -->|Sí| N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    N2 -->|No| Nno
+    Nno -->|Reintentar| N1

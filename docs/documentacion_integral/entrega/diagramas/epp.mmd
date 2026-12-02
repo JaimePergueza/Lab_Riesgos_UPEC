@@ -1,0 +1,15 @@
+flowchart TD
+    N0["Mirar EPP y pulsar R"]
+    N1{"IndiceOrden coincide con EPP_Contador"}
+    N2["Gesto y representación del elemento"]
+    N3["Incrementar contador y marcar checklist"]
+    N4["Repetir hasta completar cinco"]
+    N5["Activar TieneEPPs y fin de fase"]
+    Nno["Orden Incorrecto<br/>Audio y gesto de rechazo"]
+    N0 --> N1
+    N1 -->|Sí| N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N1 -->|No| Nno
+    Nno -->|Reintentar| N0
